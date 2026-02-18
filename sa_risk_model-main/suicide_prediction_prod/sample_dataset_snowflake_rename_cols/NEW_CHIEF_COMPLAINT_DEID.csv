@@ -1,0 +1,887 @@
+EMPI_STUDY_ID,VISIT_STUDY_ID,CHIEF_COMPLAINT,CHIEF_COMPLAINT_SUICIDE_ATTEMPT_FLAG
+PATIENT_7dfd6c4d373695d9,VISIT_c4707ea2c71e2d55,FEVER                                                  ,0
+PATIENT_d488348ee1a96567,VISIT_b9621e5bd160ebbe,M25.579                                                ,0
+PATIENT_6d05d346a765ff44,VISIT_8cba56e1a5f5af41,SINGLE VISIT                                           ,0
+PATIENT_83abfdce13be6f53,VISIT_a50b9a22391bfa75,CLINIC VISIT                                           ,0
+PATIENT_27dd304eb5095a01,VISIT_7fc2b87113f497af,CLINIC VISIT                                           ,0
+PATIENT_68c54b29b066f42c,VISIT_ff2edfc682fca24c,SINGLE VISIT                                           ,0
+PATIENT_7143be23223ce106,VISIT_21278595698031ee,SZ                                                     ,0
+PATIENT_43af3b0d9799cd40,VISIT_5c377d393aa4c4c4,RABIES                                                 ,0
+PATIENT_73c062fd8b83c862,VISIT_17dc63b3b5088548,GEN MED                                                ,0
+PATIENT_278dd6d264e40b30,VISIT_a15ea69dfcb82cfe,M25.521                                                ,0
+PATIENT_9af12a1e1e215507,VISIT_2b3d2593a2011884,CLINIC VISIT                                           ,0
+PATIENT_ecaa449fb4fed8fc,VISIT_6d630c424728f823,LABWORK                                                ,0
+PATIENT_d43e017c47010ff9,VISIT_ce67785907de6f84,LABWORK                                                ,0
+PATIENT_0193298cbca41fac,VISIT_f266358062b24a7c,OFFICE VISIT                                           ,0
+PATIENT_eb60d95f417f7413,VISIT_1af406ffa0745e4c,RADIOLOGY EXAM                                         ,0
+PATIENT_c642cb8b622ad1d9,VISIT_70d9c2b435104e23,CHEST PAIN                                             ,0
+PATIENT_ae8dee020e034ea4,VISIT_e101d795dd4eacc3,INGESTION                                              ,0
+PATIENT_7143be23223ce106,VISIT_1a86fbb5bec64f51,CLINIC VISIT                                           ,0
+PATIENT_3ecc2822a16e1afb,VISIT_a9a6dca7f965913f,R74.01 Z84.89 E06.3                                    ,0
+PATIENT_7f9f3430656dc457,VISIT_0ffd18c5fd818f6c,CLINIC VISIT                                           ,0
+PATIENT_836a017e408497f9,VISIT_a4295a1671ba0ae8,RADIOLOGY EXAM                                         ,0
+PATIENT_3820bb7ed5469741,VISIT_20d7d67672577c59,CLINIC VISIT                                           ,0
+PATIENT_567b72c87fc4fc60,VISIT_e047ab6de44da38f,CLINIC VISIT                                           ,0
+PATIENT_1c7271e9ee5a9a1c,VISIT_b6ca504a69ec6f7a,FELL ON BIKE LOSS OF CONSCIOUSNESS                     ,0
+PATIENT_020d598f11127b3e,VISIT_bab8e2117505e7d8,KNEE INJURY                                            ,0
+PATIENT_13be813aa3a75d87,VISIT_ad5245e29d35f326,CHEST PAIN                                             ,0
+PATIENT_69fc5714a5d55a49,VISIT_9d7916b9c2d35b8a,CLINIC VISIT                                           ,0
+PATIENT_c415d3227ad160c1,VISIT_aeea7695459aa166,SINGLE VISIT                                           ,0
+PATIENT_d76c7be61d0705c7,VISIT_3d9e28bee9d3b13d,CLINIC VISIT                                           ,0
+PATIENT_4285f8108f9b94ca,VISIT_eb911faeba8029d8,CLINIC VISIT                                           ,0
+PATIENT_6d05d346a765ff44,VISIT_bd21e14af1994519,SHOUDLER PAIN                                          ,0
+PATIENT_2f1e4235435a5467,VISIT_289571241692ed18,ELBOW PAIN  CHRONIC  COLLATERAL LIGAMENT TEAR SUSPECTED,0
+PATIENT_9a4f0014dc77bce8,VISIT_2781a6fc97fcc0ee,URACHAL CYST                                           ,0
+PATIENT_9d4ce4ab6bc5d3a0,VISIT_59cdd1f21315dcc4,LABWORK                                                ,0
+PATIENT_7a876ac07f96eaec,VISIT_255fc20114946af3,J18.9                                                  ,0
+PATIENT_ee04b8b32f4f0d64,VISIT_42c0b72fadd05840,SCREENING  SECONDARY AMENORRHEA                        ,0
+PATIENT_8bbb6ee71377f089,VISIT_9c3655ddc3da5f3c,LABWORK                                                ,0
+PATIENT_7f9f3430656dc457,VISIT_e34467c0bf95ca00,SINGLE VISIT                                           ,0
+PATIENT_79a3ce942715b2ea,VISIT_9abbb9bdaaee6dd7,RADIOLOGY EXAM                                         ,0
+PATIENT_4339037a44428892,VISIT_cbdecafe5141cdf6,LT SHOULDER INJURY                                     ,0
+PATIENT_42aa7b386339f939,VISIT_ec7b1402910c8815,"NAUSEA,DIZZINESS                                       ",0
+PATIENT_c48784d4ffc93ad3,VISIT_281a047e92bcd373,GEN MED                                                ,0
+PATIENT_7143be23223ce106,VISIT_47382428875a4afe,EMS SEIZURE,0
+PATIENT_2fe2fff061b414b7,VISIT_5cb0a4c8b95db5b2,R ARM PAIN                                             ,0
+PATIENT_c3ae497ebdf27b49,VISIT_935ca6b30c6f6c7a,RADIOLOGY EXAM                                         ,0
+PATIENT_5b6a6bd93d947932,VISIT_d94798dcdd1365a8,CLINIC VISIT                                           ,0
+PATIENT_020d598f11127b3e,VISIT_c7061e93eae37589,LEG INJ                                                ,0
+PATIENT_16e3e1594d651924,VISIT_203333480e6ae7cb,CLINIC VISIT                                           ,0
+PATIENT_b898a5b1c7201318,VISIT_975371760f5dcdd1,RADIOLOGY EXAM                                         ,0
+PATIENT_9022d00da8532c10,VISIT_25677810efe95a55,BLOOD DRAW E66.9                                       ,0
+PATIENT_cc13b173d59603cc,VISIT_c9bb2dc49d6e6a1b,SINGLE VISIT                                           ,0
+PATIENT_020d598f11127b3e,VISIT_17e565803466518a,RT SIDED ABD PAIN                                      ,0
+PATIENT_9a4f0014dc77bce8,VISIT_4861c55b54e5a076,SINGLE VISIT                                           ,0
+PATIENT_b7536fa1f2325587,VISIT_9958eed469ad91e1,TAILBONE INJURY                                        ,0
+PATIENT_0a856dce44e648ee,VISIT_792b9223415c089b,R10.84                                                 ,0
+PATIENT_314773bf999042b6,VISIT_cf8f972ca9d6ad42,SINGLE VISIT                                           ,0
+PATIENT_eeebca3bab99d072,VISIT_86384c9649f9549d,RT. ABD PAIN,0
+PATIENT_e66cb39341d8718c,VISIT_ec34a7916cb42dd2,EYE INFECTION                                          ,0
+PATIENT_85da1dbae7cdad8b,VISIT_2efa6ea49ab7fd6b,VOMMITING                                              ,0
+PATIENT_3db1db45b9bb3e73,VISIT_ad2a4da962a27c10,RADIOLOGY EXAM                                         ,0
+PATIENT_498e4483994cbe75,VISIT_21889b369faefb09,HEADACHE  SUDDEN  SEVERE  OTHER HEADACHE SYNDROME      ,0
+PATIENT_00b197e924c0bc06,VISIT_dff64c119c5e3a5e,RADIOLOGY EXAM                                         ,0
+PATIENT_836a017e408497f9,VISIT_9853e6fdb6709d4b,CLINIC VISIT                                           ,0
+PATIENT_d488348ee1a96567,VISIT_629e6705f771a255,M79.644                                                ,0
+PATIENT_314773bf999042b6,VISIT_89ea49d9a084cf97,ACUTE MIDLINE THORACIC BACK PAIN                       ,0
+PATIENT_7f5213129b9427de,VISIT_8c39ebac7aec3053,GEN MED                                                ,0
+PATIENT_43af3b0d9799cd40,VISIT_188f80a07abb0813,RABIES X1                                              ,0
+PATIENT_7476c2471b0b9d44,VISIT_497c453dad09c059,L ELBOW INJURY                                         ,0
+PATIENT_f828b724cb31be2b,VISIT_692a267150b4724a,SINGLE VISIT                                           ,0
+PATIENT_69fc5714a5d55a49,VISIT_30881a993c1bcfda,SINGLE VISIT                                           ,0
+PATIENT_d488348ee1a96567,VISIT_b1358dbaf0ca4049,RADIOLOGY EXAM                                         ,0
+PATIENT_82d27e0802244c9d,VISIT_3c258c7ef120dc00,CLINIC VISIT                                           ,0
+PATIENT_d319d82c05777f5d,VISIT_f69ff4dbb2481780,VOMITING                                               ,0
+PATIENT_42aa7b386339f939,VISIT_c896efcf79a6c2f6,LAC/SYNCOPE                                            ,0
+PATIENT_4a06e624d3dfb620,VISIT_283526d4e5cf6c86,ABD PAIN                                               ,0
+PATIENT_202136606ccf0fdb,VISIT_62e184ffe6850ce8,CLINIC VISIT                                           ,0
+PATIENT_3db1db45b9bb3e73,VISIT_311c4b3c63d4e4be,SINGLE VISIT                                           ,0
+PATIENT_312117af74869055,VISIT_f6addcdf09237391,"E05.00, E61.1                                          ",0
+PATIENT_b898a5b1c7201318,VISIT_ab43e45e45bfe61c,SINGLE VISIT                                           ,0
+PATIENT_3ecc2822a16e1afb,VISIT_43996c2193069dea,SV SINGLE VISIT                                        ,0
+PATIENT_4a06e624d3dfb620,VISIT_6a9855166226f1d1,"APPENDIX ISSUES, LOW GRADE FEVER, N/V                  ",0
+PATIENT_20970c6ca10a5828,VISIT_a2d09c5fa8e07528,CLINIC VISIT                                           ,0
+PATIENT_e1207578af21e786,VISIT_9797e52b955da6e2,N39.44                                                 ,0
+PATIENT_ef9a105899dfbbeb,VISIT_24d6bf6472b16ef1,CLINIC VISIT                                           ,0
+PATIENT_9a4f0014dc77bce8,VISIT_b3fa26f133f91172,SINGLE VISIT                                           ,0
+PATIENT_e642cc4251b40a72,VISIT_8ecfc7728f089995,SCROTUM SWELLING  OTHER SPECIFIED DISORDERS OF THE MALE,0
+PATIENT_449106b8015f4660,VISIT_f676c53d7905a03d,SINGLE VISIT                                           ,0
+PATIENT_ee04b8b32f4f0d64,VISIT_1d79d365ef8b5fea,CLINIC VISIT                                           ,0
+PATIENT_d930169156cca445,VISIT_a655a17309cee596,EMS ASTHMA                                             ,0
+PATIENT_7f9f3430656dc457,VISIT_b4c04ff9df68171d,EMS-PAIN                                               ,0
+PATIENT_1ac2c4909366750d,VISIT_691d593971ee8060,ABNORMAL BRAIN MR                                      ,0
+PATIENT_f05f247359bce984,VISIT_01c594ef80f80042,CARDIOLOGY VISIT                                       ,0
+PATIENT_290b59e0d163bf8e,VISIT_0d20b32bc3d55d4a,"OBSTRUCTIVE SLEEP APNEA (ADULT) (PEDIATRIC), STRE,     ",0
+PATIENT_297170def1383914,VISIT_1bb778827fbee80a,SINGLE VISIT                                           ,0
+PATIENT_7dfd6c4d373695d9,VISIT_b42b119de8162a2c,CLINIC VISIT                                           ,0
+PATIENT_e3b6d4b896edc492,VISIT_d53ad9c625698331,SINGLE VISIT                                           ,0
+PATIENT_dfadea146922dc69,VISIT_b3765fd4d83afe93,CLINIC VISIT                                           ,0
+PATIENT_6e183b643f26e3f7,VISIT_6873d1ffe147a907,OTHER CONSTIPATION,0
+PATIENT_6e53476b654b0b1e,VISIT_f0cda2c97ebdcaf6,CLINIC VISIT                                           ,0
+PATIENT_505abe1173f45c7c,VISIT_bbcb42206c05eb2e,RADIOLOGY EXAM                                         ,0
+PATIENT_f7a2a2cdecb70125,VISIT_1be96c4979aaa910,SINGLE VISIT                                           ,0
+PATIENT_9e83b41a241fa00f,VISIT_9330c72a81ea1cbe,CLINIC VISIT                                           ,0
+PATIENT_6c2d80bad58879f3,VISIT_8b880b39de9924f9,ARM SWELLING IN CAST                                   ,0
+PATIENT_50497912d9305f58,VISIT_1993c79ce7d683f6,SINGLE VISIT                                           ,0
+PATIENT_eb60d95f417f7413,VISIT_1db22bd52dd4d87b,SINGLE VISIT                                           ,0
+PATIENT_42aa7b386339f939,VISIT_ae112b7fee66b4c6,CLINIC VISIT                                           ,0
+PATIENT_8b2d2c01a2b704c2,VISIT_432c7292e0a2a524,CLINIC VISIT                                           ,0
+PATIENT_4339037a44428892,VISIT_266f5731851462e5,RADIOLOGY EXAM                                         ,0
+PATIENT_6d05d346a765ff44,VISIT_ed09ec87a316b032,RADIOLOGY EXAM                                         ,0
+PATIENT_020d598f11127b3e,VISIT_2bba9bd62e04214b,GTUBE PROBLEM                                          ,0
+PATIENT_0a97196f6add4c54,VISIT_075e7033365e010c,FLU                                                    ,0
+PATIENT_d488348ee1a96567,VISIT_0870b2d0c2bfe5f8,SLEEP LAB VISIT                                        ,0
+PATIENT_7143be23223ce106,VISIT_f8719ab0cc212470,EMS SIEZURE                                            ,0
+PATIENT_836a017e408497f9,VISIT_e5fb8604a7909b33,CLINIC VISIT                                           ,0
+PATIENT_882dfeae6f046e09,VISIT_5a5863f1d5595e54,"PAIN OF RIGHT HAND, RIGHT WRIST PAIN                   ",0
+PATIENT_c415d3227ad160c1,VISIT_1c90c762293a479e,SCOLIOSIS                                              ,0
+PATIENT_eac59bb5858e18d2,VISIT_ff5212cd7636d0bf,LABWORK                                                ,0
+PATIENT_c415d3227ad160c1,VISIT_2210df7bb20e7282,DIABETES EDUCATION                                     ,0
+PATIENT_6e183b643f26e3f7,VISIT_916dae37a650db9b,CHRONIC CONSTIPATION WITH OVERFLOW INCONTINENCE        ,0
+PATIENT_2f1e4235435a5467,VISIT_6581d72459633dd6,SINGLE VISIT                                           ,0
+PATIENT_83e170b5b01e38af,VISIT_03d394e6acd575d0,EMS SEIZ                                               ,0
+PATIENT_d43e017c47010ff9,VISIT_1af2899cb1629127,ABD PAIN,0
+PATIENT_741d5eca7a00602c,VISIT_83a2472c96164519,RESTLESSNESS  AGITATION   ATRESIA                      ,0
+PATIENT_d9d2a5d67f6dee68,VISIT_899f46fc3cfea50c,CLINIC VISIT                                           ,0
+PATIENT_2f0d7d99e10ab720,VISIT_f48eb7eee4fc1a2c,COUGH                                                  ,0
+PATIENT_0796f83fd3fea34d,VISIT_5ae47d72d9a1176b,SINGLE VISIT                                           ,0
+PATIENT_68c54b29b066f42c,VISIT_e44c2ec4ccc259d6,SINGLE VISIT                                           ,0
+PATIENT_3f4d28fbf0fae770,VISIT_1745af3b3b6db206,SINGLE VISIT                                           ,0
+PATIENT_eb4a77567ffe73cb,VISIT_c8da9305c9c28abb,SINGLE VISIT                                           ,0
+PATIENT_69fc5714a5d55a49,VISIT_762f01222c6b55ac,ABD PAIN  EPIGASTRIC                                   ,0
+PATIENT_81e91c5fccdf5a22,VISIT_4deb7ec419e5109e,CLINIC VISIT                                           ,0
+PATIENT_13be813aa3a75d87,VISIT_1cb85a51d6a0162a,CLINIC VISIT                                           ,0
+PATIENT_42aa7b386339f939,VISIT_910b723a93cfe9db,CLINIC VISIT                                           ,0
+PATIENT_12d845dd2f77194d,VISIT_90a9952fb05a2842,CLINIC VISIT                                           ,0
+PATIENT_0193298cbca41fac,VISIT_54e3ce4a12e7520c,OFFICE VISIT                                           ,0
+PATIENT_3c38c6fbb448f255,VISIT_861810e8c8b6a059,SINGLE VISIT                                           ,0
+PATIENT_89a4b95fd9a44529,VISIT_764ddbb702e08514,RABIES #3                                              ,0
+PATIENT_55c828fb70f414de,VISIT_33ea14a2d96af566,CLINIC VISIT                                           ,0
+PATIENT_0193298cbca41fac,VISIT_217005ef5984cf7a,OFFICE VISIT                                           ,0
+PATIENT_f828b724cb31be2b,VISIT_f848c0c1712c8330,LABWORK                                                ,0
+PATIENT_337d2dd4c899d726,VISIT_d6899f19ffab6a8a,SINGLE VISIT                                           ,0
+PATIENT_c415d3227ad160c1,VISIT_2a1da80f2379dc1c,SINGLE VISIT                                           ,0
+PATIENT_06cef45e2a0cfc3a,VISIT_8a0dbbcfbacd4661,CLINIC VISIT                                           ,0
+PATIENT_0e16336e8d770855,VISIT_4a6d8ce05ecd2eeb,POSS SEIZURE                                           ,0
+PATIENT_ae42107d93e697c3,VISIT_fe7aeb0e1f6a4e4c,SHOULDER PAIN                                          ,0
+PATIENT_c3ae497ebdf27b49,VISIT_9df8b8cb68efab99,ARM INJURY                                             ,0
+PATIENT_b6b54a5e98660893,VISIT_f898319e9dd55501,EXPRESSCARE EAST                                       ,0
+PATIENT_0193298cbca41fac,VISIT_d9bc305e71d168f7,OFFICE VISIT                                           ,0
+PATIENT_09c0f024c88026fd,VISIT_8619af039b8c8054,SINGLE VISIT                                           ,0
+PATIENT_7f5213129b9427de,VISIT_96229b1b567996e2,CLINIC VISIT                                           ,0
+PATIENT_a07c7511b1eb8ea2,VISIT_873af87a87aa98e2,RADIOLOGY EXAM                                         ,0
+PATIENT_d11361bf08b00647,VISIT_15edbfeb0cd1b0d1,RADIOLOGY EXAM                                         ,0
+PATIENT_1d9a8c11f1b47630,VISIT_a218500584ee593a,M25.511                                                ,0
+PATIENT_e73753e74221d3aa,VISIT_48c5fb26a14f8492,RADIOLOGY EXAM                                         ,0
+PATIENT_a07c7511b1eb8ea2,VISIT_7cceca5a9a43c7db,EMS L ELBOW DISLOC                                     ,0
+PATIENT_039e5028f7883ab0,VISIT_e6a989d4698cf4c0,BROKEN ARM                                             ,0
+PATIENT_d16a8f47fc403417,VISIT_868e89ff135ddae0,LT THUMB INJURY FROM SOFTBALL                          ,0
+PATIENT_0223397125d834d2,VISIT_77e5fd3e00424b8b,RADIOLOGY EXAM                                         ,0
+PATIENT_e3d5f7b8aa1e84a1,VISIT_44b62c87b74301d9,CLINIC VISIT                                           ,0
+PATIENT_1b1cd3e0cbac52a6,VISIT_79dab1d0a963f650,SNORING                                                ,0
+PATIENT_5b6a6bd93d947932,VISIT_8a0e93fd0343e6d0,CLINIC VISIT                                           ,0
+PATIENT_ceaf0a5b7ee4eda0,VISIT_dca0674ff7e6c3bf,PROGRESSIVELY WORSENING DYSMENORRHEA PATIENT NOT PREGNA,0
+PATIENT_eac59bb5858e18d2,VISIT_2bd431cfcc0ce089,LABWORK                                                ,0
+PATIENT_ee04b8b32f4f0d64,VISIT_b56eaa58f3215262,EATING DISORDER,0
+PATIENT_9af12a1e1e215507,VISIT_548d060a3584e1be,LABWORK                                                ,0
+PATIENT_dfadea146922dc69,VISIT_518fd3e2637a7342,SINGLE VISIT                                           ,0
+PATIENT_7f5213129b9427de,VISIT_f616def5c38fc26c,SHORT STATURE                                          ,0
+PATIENT_84cb0bf3da91f727,VISIT_a5965a4ad4063d96,CLINIC VISIT                                           ,0
+PATIENT_d16a8f47fc403417,VISIT_5d7c5ac9b0084bd5,LEFT PAIN IN STOMACH VOMINTING FATIGUE                 ,0
+PATIENT_cd06f8db8b9caee0,VISIT_bdd331aac41b8ba8,LIP LAC                                                ,0
+PATIENT_830261adf073ada0,VISIT_80e2278eecbf709d,ECHO VISIT                                             ,0
+PATIENT_2a8a055399e7a4f5,VISIT_8c410546c41e4828,THROMBUS                                               ,0
+PATIENT_6e183b643f26e3f7,VISIT_88838c3b84b5fd00,CLINIC VISIT                                           ,0
+PATIENT_42ba34edb37003cd,VISIT_e15314ffdfd2545c,LABWORK                                                ,0
+PATIENT_3ecc2822a16e1afb,VISIT_e4ddf74419d2a060,EEG VISIT                                              ,0
+PATIENT_de94caa6d9079850,VISIT_2b06c9bf14e778f8,PRIVATE                                                ,0
+PATIENT_d319d82c05777f5d,VISIT_35786e3d270236bd,"FEVER, COUGH, TIRED",0
+PATIENT_ceaf0a5b7ee4eda0,VISIT_d5ea2c49cb5a61f0,CLINIC VISIT                                           ,0
+PATIENT_dfadea146922dc69,VISIT_e9a03f51b97a21c9,ABDOMINAL PAIN GERD                                    ,0
+PATIENT_1c8844a496ae73e2,VISIT_0671b53bf81ba1c8,FEVER ACUTE COUGH                                      ,0
+PATIENT_f05f247359bce984,VISIT_2be85e4c2d06968d,CLINIC VISIT                                           ,0
+PATIENT_3a8de44bc3aef3c0,VISIT_fd67018e09fd929b,SINGLE VISIT                                           ,0
+PATIENT_7a8d5fc7d0648432,VISIT_a414bf77dbd80e4b,SINGLE VISIT                                           ,0
+PATIENT_b4b5f33e40571eb2,VISIT_9b780b1246e7276e,J45.21                                                 ,0
+PATIENT_5c6fa33a2464e82c,VISIT_a788ea5b01371305,RADIOLOGY EXAM                                         ,0
+PATIENT_6d2e5530dbbecd50,VISIT_85dd91ce110bfab4,MULTIPLE TRAUMA,0
+PATIENT_7f9f3430656dc457,VISIT_3d456ac9ae124eb6,ABD PAIN                                               ,0
+PATIENT_69fc5714a5d55a49,VISIT_6fa7cb63779fb0ce,SINGLE VISIT                                           ,0
+PATIENT_4af3ec28852c85d5,VISIT_bc65b6e012e8cf33,CLINIC VISIT                                           ,0
+PATIENT_e73753e74221d3aa,VISIT_6a6fd09cd0e8896e,RIGHT KNEE PAIN PAIN  INFLAMMATION                     ,0
+PATIENT_6c2d80bad58879f3,VISIT_d3275fc01d031728,RADIOLOGY EXAM                                         ,0
+PATIENT_202136606ccf0fdb,VISIT_66fda5516cb60ea9,CLINIC VISIT                                           ,0
+PATIENT_c642cb8b622ad1d9,VISIT_4dbd82fceef6d604,ANKLE INJURY                                           ,0
+PATIENT_f635c588e8d95ad4,VISIT_9443924a570618fb,FALL                                                   ,0
+PATIENT_6e183b643f26e3f7,VISIT_9ba26d400a30bbf4,SINGLE VISIT                                           ,0
+PATIENT_eb60d95f417f7413,VISIT_a07d628468821ed8,SINGLE VISIT                                           ,0
+PATIENT_27c9dfff713479f2,VISIT_abe9bd49c54e78fd,SINGLE VISIT                                           ,0
+PATIENT_42aa7b386339f939,VISIT_1b250846f9830695,CLINIC VISIT                                           ,0
+PATIENT_94d8c81eee3a5352,VISIT_6901d98ebd8120d4,CLINIC VISIT                                           ,0
+PATIENT_8b2d2c01a2b704c2,VISIT_16686029a3982348,"FALL, TAILBONE INJURY",0
+PATIENT_d0665ef1f90e406a,VISIT_c6735e5762b03a01,HEAD INJ                                               ,0
+PATIENT_3c97c4912bd9590c,VISIT_aa3e8ed956ea2de1,CLINIC VISIT                                           ,0
+PATIENT_aa2ce315cd3fce39,VISIT_7ddeeee1bcfd88a4,SHORT STATURE                                          ,0
+PATIENT_c415d3227ad160c1,VISIT_8ddcb8806488eead,SINGLE VISIT                                           ,0
+PATIENT_42aa7b386339f939,VISIT_0862e5c518f1adc1,GEN MED                                                ,0
+PATIENT_d16a8f47fc403417,VISIT_d61c3c6b655119ac,LFT INJURY                                             ,0
+PATIENT_020d598f11127b3e,VISIT_a109a2497f21e11c,FINGER PAIN                                            ,0
+PATIENT_0373685b4cca2c5a,VISIT_724230130e5297bc,HEART CENTER VISIT                                     ,0
+PATIENT_e29fdd424aec257f,VISIT_18e58749fa69a1b8,CLINIC VISIT                                           ,0
+PATIENT_6d2e5530dbbecd50,VISIT_61b22632baf746bd,RADIOLOGY EXAM                                         ,0
+PATIENT_741d5eca7a00602c,VISIT_de549035b6f773ac,LABWORK                                                ,0
+PATIENT_96b4da23a7f2e5e8,VISIT_52efc0fb723eabac,PNEUMONIA/HIGH HR,0
+PATIENT_dfadea146922dc69,VISIT_cfa9af31e0c722e1,SYNCOPE                                                ,0
+PATIENT_3820bb7ed5469741,VISIT_a19a5b42045f0479,CLINIC VISIT                                           ,0
+PATIENT_9445397a947d3fc8,VISIT_c160b10b32d0dd91,LABWORK                                                ,0
+PATIENT_24a63275f30718b9,VISIT_a044dfbe2ee0a371,EXPRESSCARE EAST                                       ,0
+PATIENT_3ecc2822a16e1afb,VISIT_ef9abe5c25f2460e,R74.01 E56.9                                           ,0
+PATIENT_17c565f300365a5a,VISIT_11f61453d054c9b5,ALLERGIC REACTION                                      ,0
+PATIENT_91a3c7d132d369a6,VISIT_383bdbef3d719bbd,DEHYDRATION,0
+PATIENT_d488348ee1a96567,VISIT_9d2b3fa6f3e3591d,INDICATION NOT FOUND  DISORDER OF BONE  UNSPECIFIED  DI,0
+PATIENT_3ecc2822a16e1afb,VISIT_2b04308396828474,R74.8                                                  ,0
+PATIENT_d488348ee1a96567,VISIT_ec0b1ca7bc6bc9dd,RADIOLOGY EXAM                                         ,0
+PATIENT_297170def1383914,VISIT_3ecbb00571eba6d1,"A, DX: J98.01                                          ",0
+PATIENT_936b7cfb2bc54768,VISIT_e11a50f09e83c00a,SINGLE VISIT                                           ,0
+PATIENT_27c9dfff713479f2,VISIT_269fa77103454cd6,SINGLE VISIT                                           ,0
+PATIENT_e3d5f7b8aa1e84a1,VISIT_2c12af475ef5efdb,SINGLE VISIT                                           ,0
+PATIENT_074af641f45d8f03,VISIT_0e79f186c2dfedd4,CLINIC VISIT                                           ,0
+PATIENT_d488348ee1a96567,VISIT_eca40239df01a8f5,R53.83 R21                                             ,0
+PATIENT_13be813aa3a75d87,VISIT_c646fc97135b328f,HEART CENTER VISIT                                     ,0
+PATIENT_defb2fbd59cae22b,VISIT_f1aa848b7c8ada32,BACK PAIN                                              ,0
+PATIENT_038b555f5cfda4df,VISIT_9de8a31f7f4c5ee4,R23.1                                                  ,0
+PATIENT_7f9f3430656dc457,VISIT_595ce3c70b4bf430,SINGLE VISIT                                           ,0
+PATIENT_5b48417866de0b27,VISIT_60a1f8cb88269cd0,CLINIC VISIT                                           ,0
+PATIENT_e4b4bf3682631d2b,VISIT_486158ca327c3682,SINGLE VISIT                                           ,0
+PATIENT_0193298cbca41fac,VISIT_a291b7644f54893a,OFFICE VISIT                                           ,0
+PATIENT_f635c588e8d95ad4,VISIT_65209b2ea35a378c,SEIZURES                                               ,0
+PATIENT_27c9dfff713479f2,VISIT_3cb719e54112161c,RESP                                                   ,0
+PATIENT_94d8c81eee3a5352,VISIT_4317381ab32c7c7f,ENLARGED LIVER   HEPATOMEGALY                          ,0
+PATIENT_d76c7be61d0705c7,VISIT_6ca13a7e42b3f8e4,CLINIC VISIT                                           ,0
+PATIENT_4a2927e3022a8519,VISIT_76ce9925e23a2733,RADIOLOGY EXAM                                         ,0
+PATIENT_69fc5714a5d55a49,VISIT_492e4541f279c28c,CLINIC VISIT                                           ,0
+PATIENT_5c6fa33a2464e82c,VISIT_ca3556b974a7ac3d,RADIOLOGY EXAM                                         ,0
+PATIENT_1eba43d4dd058164,VISIT_a26502e9189ee73d,FEVER AND SORE THROAT                                  ,0
+PATIENT_dfadea146922dc69,VISIT_6f89c547aabfad7f,HEART PALPITATIONS                                     ,0
+PATIENT_03f94034d8a5c84f,VISIT_3e75fb3cf2177014,EMS ALLERGIC REACTION                                  ,0
+PATIENT_8b2d2c01a2b704c2,VISIT_3e42fb48cacd3fb1,"SORE THROAT, COUGH",0
+PATIENT_27c9dfff713479f2,VISIT_b30a0001daae3a87,LABWORK                                                ,0
+PATIENT_0193298cbca41fac,VISIT_ac0b3b6da8df0641,OFFICE VISIT                                           ,0
+PATIENT_fea0a03744906acd,VISIT_6d86c8eea4606abd,RADIOLOGY EXAM                                         ,0
+PATIENT_202136606ccf0fdb,VISIT_3006587e2e3495e6,NOCTURNAL HEADACHES                                    ,0
+PATIENT_c415d3227ad160c1,VISIT_2493aa371d78d6fc,ACUTE RIGHT HIP PAIN  SACROILIAC JOINT DYSFUNCTION OF R,0
+PATIENT_43af3b0d9799cd40,VISIT_9ac429a721ebe807,RABIES VACCINE                                         ,0
+PATIENT_0a856dce44e648ee,VISIT_a8d426ae8d0b4aa7,N93.9                                                  ,0
+PATIENT_d488348ee1a96567,VISIT_e73900ffbf13c0f6,CHRONIC SINUSITIS                                      ,0
+PATIENT_836a017e408497f9,VISIT_b8d93710d6da298e,CLINIC VISIT                                           ,0
+PATIENT_3c38c6fbb448f255,VISIT_af0e10b267c7f2c9,RADIOLOGY EXAM                                         ,0
+PATIENT_27c9dfff713479f2,VISIT_b69831e59c57e98a,J98.01 J18.9                                           ,0
+PATIENT_1b1cd3e0cbac52a6,VISIT_72ef4bd9653b972c,CLINIC VISIT                                           ,0
+PATIENT_dfadea146922dc69,VISIT_226086dbd81b7d8c,CLINIC VISIT                                           ,0
+PATIENT_67e63661aaf82443,VISIT_c8e7b78c9b8b0adb,SINGLE VISIT                                           ,0
+PATIENT_29c757476940b414,VISIT_c7f749372c259daf,CLINIC VISIT                                           ,0
+PATIENT_20970c6ca10a5828,VISIT_01184cb31d9d695f,CLINIC VISIT                                           ,0
+PATIENT_7ba85962b9a3bb1a,VISIT_b90e857cc0668ce8,RADIOLOGY EXAM                                         ,0
+PATIENT_9445397a947d3fc8,VISIT_6d293434920b090c,95810                                                  ,0
+PATIENT_d319d82c05777f5d,VISIT_e13212f81ba22d08,RADIOLOGY EXAM                                         ,0
+PATIENT_69fc5714a5d55a49,VISIT_06a1c17c6c9ba502,CLINIC VISIT                                           ,0
+PATIENT_312117af74869055,VISIT_8bb458791904a20b,RIGHT LOWER LEG LESION  PAIN IN RIGHT LOWER LEG        ,0
+PATIENT_cd06f8db8b9caee0,VISIT_e555011154c5872e,INTERMITTENT PAIN  LEFT TESTICULAR PAIN                ,0
+PATIENT_4a06e624d3dfb620,VISIT_253d2d1803592dd5,INJURY OF TOE ON RIGHT FOOT                            ,0
+PATIENT_89a4b95fd9a44529,VISIT_a486274092d5b506,BAT EXPOSURE BAT TESTED POSSITIVE FOR RABIES           ,0
+PATIENT_55c828fb70f414de,VISIT_0009e6340e8409f3,EMS KNEE INJURY                                        ,0
+PATIENT_020d598f11127b3e,VISIT_96aec16733a601ee,AMS,0
+PATIENT_aa2ce315cd3fce39,VISIT_9d8a81313a153d7c,CLINIC VISIT                                           ,0
+PATIENT_5c46ea9d1a5a1e45,VISIT_448cc7c499afe727,SINGLE VISIT                                           ,0
+PATIENT_eb4a77567ffe73cb,VISIT_26fdba902847dedc,LABWORK                                                ,0
+PATIENT_14ccfe374033c64a,VISIT_1ee8c08f25bf7ac6,SINGLE VISIT                                           ,0
+PATIENT_312117af74869055,VISIT_0ce95f24de8bb7af,"Thyrotoxicosis with diffuse goiter without thyrot,     ",0
+PATIENT_0845d410f578f31f,VISIT_b4973c0bd23033bb,ABD PAIN                                               ,0
+PATIENT_039e5028f7883ab0,VISIT_d5634f900bf777a2,R LOWER LEG INURY                                      ,0
+PATIENT_d16a8f47fc403417,VISIT_70917c4176db90a7,FEVER X5DAYS                                           ,0
+PATIENT_143c42c994625c33,VISIT_cc41a2af945cf907,BLOOD DRAW/E78.5                                       ,0
+PATIENT_8b2d2c01a2b704c2,VISIT_335480b448fbc587,LABWORK                                                ,0
+PATIENT_a7223d7313bc93bd,VISIT_14aa5231c026398f,LABS Z91.012 Z91.018                                   ,0
+PATIENT_7f9f3430656dc457,VISIT_fe82aeaff0c86e81,SINGLE VISIT                                           ,0
+PATIENT_6d2e5530dbbecd50,VISIT_ced81b2933d0cfc1,RADIOLOGY EXAM                                         ,0
+PATIENT_3c38c6fbb448f255,VISIT_bcfd53774af9f8ad,RADIOLOGY EXAM                                         ,0
+PATIENT_69fc5714a5d55a49,VISIT_67b04d5f724ee362,SINGLE VISIT                                           ,0
+PATIENT_69d14e337cf860f9,VISIT_56216a43e32966cb,X RAY                                                  ,0
+PATIENT_0193298cbca41fac,VISIT_bd9beadf39706aee,OFFICE VISIT                                           ,0
+PATIENT_f828b724cb31be2b,VISIT_5010198f9bf998b2,CLINIC VISIT                                           ,0
+PATIENT_a07c7511b1eb8ea2,VISIT_699e1d39e4b10f93,RADIOLOGY EXAM                                         ,0
+PATIENT_f2a4e5b56c12422c,VISIT_d261001d19b096d3,CLINIC VISIT                                           ,0
+PATIENT_8b2d2c01a2b704c2,VISIT_03940463c70b6218,"BACK PAIN, SOB",0
+PATIENT_7f5213129b9427de,VISIT_314bfb7ac2571a9c,UNCONTROLLED DIABETES                                  ,0
+PATIENT_f05f247359bce984,VISIT_22285eef1b3bfdd4,EMS INGESTION                                          ,0
+PATIENT_e73753e74221d3aa,VISIT_09b2c5cd878d67a9,RADIOLOGY EXAM                                         ,0
+PATIENT_84cb0bf3da91f727,VISIT_ccff5b632c8cf53b,CLINIC VISIT                                           ,0
+PATIENT_94d8c81eee3a5352,VISIT_e7aaf7ad8d5bfb44,LABWORK                                                ,0
+PATIENT_ae42107d93e697c3,VISIT_7638a429f6d6a83a,RADIOLOGY EXAM                                         ,0
+PATIENT_5c6fa33a2464e82c,VISIT_e65a92ad08836245,RADIOLOGY EXAM                                         ,0
+PATIENT_3c38c6fbb448f255,VISIT_61e801bf98580269,SINGLE VISIT                                           ,0
+PATIENT_711c7c8d356926cc,VISIT_d7094795ec7d20e0,RADIOLOGY EXAM                                         ,0
+PATIENT_2a8a055399e7a4f5,VISIT_3884a29aa3970b92,SINGLE VISIT                                           ,0
+PATIENT_4285f8108f9b94ca,VISIT_d082fa6b94c46b89,CLINIC VISIT                                           ,0
+PATIENT_8395ab70ec65f003,VISIT_8d544f9a2c03ac28,"RASH, NECK PAIN                                        ",0
+PATIENT_5c6fa33a2464e82c,VISIT_6ad9dd88d2c541a4,EMS-ARM FX                                             ,0
+PATIENT_fe2635daae96e278,VISIT_3b84428e4791b82e,RADIOLOGY EXAM                                         ,0
+PATIENT_66dfec85011b367d,VISIT_1319697c50b61bdc,CLINIC VISIT                                           ,0
+PATIENT_14ccfe374033c64a,VISIT_016ba27ed27f2e76,SINGLE VISIT                                           ,0
+PATIENT_c3ff41da4760eb90,VISIT_f54cc9de660a76c5,ACUTE PAIN LEFT WRIST                                  ,0
+PATIENT_51265320054fef01,VISIT_8e81c167323c3128,GENERALIZED HPERMOBILITY SPECTRUM DISORDER             ,0
+PATIENT_53f40a74cf359770,VISIT_ffde886b9e0b5719,CLINIC VISIT                                           ,0
+PATIENT_c415d3227ad160c1,VISIT_4318063ffd552aa4,SINGLE VISIT                                           ,0
+PATIENT_7143be23223ce106,VISIT_00b9ce24e14b80c6,EEG VISIT                                              ,0
+PATIENT_d319d82c05777f5d,VISIT_d9baaf41032cca8f,CLINIC VISIT                                           ,0
+PATIENT_55c2964ba0db2d74,VISIT_dc1cbf230a629b10,SINGLE VISIT                                           ,0
+PATIENT_b8fbfd271d09ff29,VISIT_548a684a8ddaab03,SOB/THROAT CLOSING                                     ,0
+PATIENT_c1b8be61eb5a4b65,VISIT_90f8c73263c0ef0f,HEAD INJURY                                            ,0
+PATIENT_0796f83fd3fea34d,VISIT_1a680ddbcbd0f2b3,SINGLE VISIT                                           ,0
+PATIENT_020d598f11127b3e,VISIT_81993f7729ab3e43,OLIGOMENORRHEA  PLEASE ASSESS ENDOMETIAL LINING THICKNE,0
+PATIENT_3db1db45b9bb3e73,VISIT_5e5301de8ca68511,SINGLE VISIT                                           ,0
+PATIENT_17c565f300365a5a,VISIT_7e4f092c88e40210,SINGLE VISIT                                           ,0
+PATIENT_126ac123dcc7e34c,VISIT_a79599703388a5d2,SINGLE VISIT                                           ,0
+PATIENT_3a8de44bc3aef3c0,VISIT_1d75b4aedcc950b4,CLINIC VISIT                                           ,0
+PATIENT_68c54b29b066f42c,VISIT_c661aa17521457b3,FEVER   FEVER OF UNKNOWN ORIGIN  FEVER  UNSPECIFIED  AC,0
+PATIENT_202136606ccf0fdb,VISIT_90bbf4bd5216b66b,SINGLE VISIT                                           ,0
+PATIENT_498e4483994cbe75,VISIT_ad9516e9f029c2dc,SINGLE VISIT                                           ,0
+PATIENT_3a8de44bc3aef3c0,VISIT_cfc25582ce4a4f22,LEFT WRIST                                             ,0
+PATIENT_561565b055c0ec28,VISIT_9c8f0ebac8b2eed7,SV SINGLE VISIT                                        ,0
+PATIENT_9e83b41a241fa00f,VISIT_096d9f7ec18a398e,LEG PAINS/PAINFUL TO STAND                             ,0
+PATIENT_81e91c5fccdf5a22,VISIT_5299e0a77bd40b4c,CLINIC VISIT                                           ,0
+PATIENT_13be813aa3a75d87,VISIT_d38e4f32e3a7508a,CLINIC VISIT                                           ,0
+PATIENT_8854a681c7293406,VISIT_8a24e04922775430,SINGLE VISIT                                           ,0
+PATIENT_9a4f0014dc77bce8,VISIT_044b9d2fe27c4adc,SINGLE VISIT                                           ,0
+PATIENT_9af12a1e1e215507,VISIT_2ac011c7f776e570,LABWORK                                                ,0
+PATIENT_485f4eba8ab72b30,VISIT_c6755fe7fc6bfa0b,FACE SWOLLEN                                           ,0
+PATIENT_9e83b41a241fa00f,VISIT_c3f8e0d386b7909c,VOMITING                                               ,0
+PATIENT_6c2d80bad58879f3,VISIT_65caffa2fc641ef3,EC-FX                                                  ,0
+PATIENT_17c565f300365a5a,VISIT_72c146c23628640f,ALLERGIC REACTION                                      ,0
+PATIENT_01d9385994989182,VISIT_d92fd2306e972ac4,SINGLE VISIT                                           ,0
+PATIENT_202136606ccf0fdb,VISIT_aed9df8f85d42099,HEARING AID BATTERIES                                  ,0
+PATIENT_498e4483994cbe75,VISIT_bb3a7d293898840e,CLINIC VISIT                                           ,0
+PATIENT_312117af74869055,VISIT_e7bd65eb366afca8,E05.90                                                 ,0
+PATIENT_3ecc2822a16e1afb,VISIT_a7d1a4495e0e6adb,R76.8                                                  ,0
+PATIENT_5b6a6bd93d947932,VISIT_e4db904b2c354efe,CLINIC VISIT                                           ,0
+PATIENT_3c97c4912bd9590c,VISIT_a7a0f1694f0dd90d,CLINIC VISIT                                           ,0
+PATIENT_0223397125d834d2,VISIT_0795711022281187,SINGLE VISIT                                           ,0
+PATIENT_d9d2a5d67f6dee68,VISIT_08131f0224382fbf,CLINIC VISIT                                           ,0
+PATIENT_3b5dc1e7dc74193c,VISIT_4bab7bbeea1d2c1b,FEVER AND COUGH                                        ,0
+PATIENT_315b7554497b4792,VISIT_d160d49784d479f6,"COUGHING BLOOD, PNEUMONIA",0
+PATIENT_ccc489b6ae3390c7,VISIT_9d6e2e5c611a2860,RING STUCK ON FINGER                                   ,0
+PATIENT_af13412bfc9ffb14,VISIT_7266b20e0735365f,GEN MED                                                ,0
+PATIENT_3c38c6fbb448f255,VISIT_2f83c3967d92a3af,RADIOLOGY EXAM                                         ,0
+PATIENT_81e91c5fccdf5a22,VISIT_6644ba26fbb031f1,SINGLE VISIT                                           ,0
+PATIENT_4a2927e3022a8519,VISIT_e77696af8cd75fdd,RADIOLOGY EXAM                                         ,0
+PATIENT_7a876ac07f96eaec,VISIT_78fa79d70f8368b1,SINGLE VISIT                                           ,0
+PATIENT_00b197e924c0bc06,VISIT_d813d2e0060fea98,SINGLE VISIT                                           ,0
+PATIENT_5c6fa33a2464e82c,VISIT_226d74b9aa47ca7a,RADIOLOGY EXAM                                         ,0
+PATIENT_d9d2a5d67f6dee68,VISIT_efc6e424b8a69ee1,LOWER BACK PAIN DOWN TO HIPS,0
+PATIENT_17c565f300365a5a,VISIT_d7c166efb4d44886,CLINIC VISIT                                           ,0
+PATIENT_d488348ee1a96567,VISIT_3fe605e373909d1d,SINGLE VISIT                                           ,0
+PATIENT_312117af74869055,VISIT_6d7dea0e8896a68f,SINGLE VISIT                                           ,0
+PATIENT_0373685b4cca2c5a,VISIT_1ba00c0ae114f519,VOMITING,0
+PATIENT_209356ddcf1057bc,VISIT_3c4c91a4255bbcbb,SINGLE VISIT                                           ,0
+PATIENT_12d845dd2f77194d,VISIT_3423b903a089b763,HEART CENTER VISIT                                     ,0
+PATIENT_27c9dfff713479f2,VISIT_cbc8c5f94d8d4c3c,PNA,0
+PATIENT_13be813aa3a75d87,VISIT_4ec4442c8b6fbd27,CLINIC VISIT                                           ,0
+PATIENT_4bccc63d4f4422ea,VISIT_3d7cde5fa99f9ffb,RADIOLOGY EXAM                                         ,0
+PATIENT_3ecc2822a16e1afb,VISIT_ee76070336838959,SINGLE VISIT                                           ,0
+PATIENT_8b2d2c01a2b704c2,VISIT_6d3b91c163e431bb,RUQ PAIN AFTER EATING  RIGHT UPPER QUADRANT PAIN       ,0
+PATIENT_24a63275f30718b9,VISIT_7f8f9fb045f5c6a9,INJURY OF LEFT SHOULDER                                ,0
+PATIENT_4a06e624d3dfb620,VISIT_3633b1114e18509a,CHEST PAINS                                            ,0
+PATIENT_020d598f11127b3e,VISIT_3ed698137ccfa5ea,NG TUBE ISSUE                                          ,0
+PATIENT_202136606ccf0fdb,VISIT_23c0300c4327cb1e,CLINIC VISIT                                           ,0
+PATIENT_eb4a77567ffe73cb,VISIT_a7cdb55d99819c2a,RADIOLOGY EXAM                                         ,0
+PATIENT_9445397a947d3fc8,VISIT_19b9995e639a5eb1,LABWORK                                                ,0
+PATIENT_9da19fb5584b5d9b,VISIT_6d3beace1edca970,CLINIC VISIT                                           ,0
+PATIENT_0fdd4a00cdeaff9f,VISIT_df66ffa09f0a684f,RIGHT KNEE PAIN                                        ,0
+PATIENT_69fc5714a5d55a49,VISIT_fe793c7a0a8ca494,ABDOMINAL PAIN   CONSTIPATION                          ,0
+PATIENT_6552d8c1689439d5,VISIT_34b76aab4d0a6e32,RADIOLOGY EXAM                                         ,0
+PATIENT_0373685b4cca2c5a,VISIT_ae5b1d6c0633d1b8,BRUISING                                               ,0
+PATIENT_81e91c5fccdf5a22,VISIT_f90c1276143d6a68,LABWORK                                                ,0
+PATIENT_6e183b643f26e3f7,VISIT_d5a02d2827330455,SINGLE VISIT                                           ,0
+PATIENT_03f94034d8a5c84f,VISIT_a74abca779e87448,SINGLE VISIT                                           ,0
+PATIENT_5970ae0c1fb74416,VISIT_a68ef8869ee31f6a,ABSCESS                                                ,0
+PATIENT_867209a3cbc33482,VISIT_35e3de4eb6fb6ff4,CLINIC VISIT                                           ,0
+PATIENT_6ee4c0bef3c768bf,VISIT_5a5865a9b2dcf411,SINGLE VISIT                                           ,0
+PATIENT_202136606ccf0fdb,VISIT_f24f7712bf0be3cb,CLINIC VISIT                                           ,0
+PATIENT_1d9a8c11f1b47630,VISIT_f79782a30059c029,S49.92XD                                               ,0
+PATIENT_9d4ce4ab6bc5d3a0,VISIT_baac25493e87388d,HEART CENTER VISIT                                     ,0
+PATIENT_d7e8c9649ee9c600,VISIT_3560137cb1f3a1a2,NF TYPE 1                                              ,0
+PATIENT_eb4a77567ffe73cb,VISIT_614e69446c9ed137,RIGHT LEG INJURY CONCERN FOR BONEY TUMOR               ,0
+PATIENT_81e91c5fccdf5a22,VISIT_67051479c68db98a,CLINIC VISIT                                           ,0
+PATIENT_7c0d76c2448b1a74,VISIT_00f081ee83a11170,MOUTH ISSUES                                           ,0
+PATIENT_a71fef3b9f837f70,VISIT_832c53e1b752ad8b,GEN MED                                                ,0
+PATIENT_e73753e74221d3aa,VISIT_08abc8c355b9e312,CHRONIC PAIN OF RIGHT KNEE                             ,0
+PATIENT_0e16336e8d770855,VISIT_5c587258fcab56e4,EEG VISIT                                              ,0
+PATIENT_c415d3227ad160c1,VISIT_6e6aceea947ce96d,DIABETES EDUCATION                                     ,0
+PATIENT_312117af74869055,VISIT_8a101e945ab33af0,CLINIC VISIT                                           ,0
+PATIENT_a107f362ec56ca50,VISIT_7b09f580616f3590,CLINIC VISIT                                           ,0
+PATIENT_5a6c173bd5331a93,VISIT_a7452622a42cc51d,CLINIC VISIT                                           ,0
+PATIENT_9af12a1e1e215507,VISIT_024141e8aaa7852d,LABWORK                                                ,0
+PATIENT_acd638a7e6968c9c,VISIT_2e39eb5cc086c0a8,CLINIC VISIT                                           ,0
+PATIENT_1fdcbf27e7ee24d7,VISIT_9b8aea0823d9376a,HEADACHE                                               ,0
+PATIENT_200de95cae50e9c4,VISIT_cd0c730e214e8950,EMS-FLU                                                ,0
+PATIENT_2a8a055399e7a4f5,VISIT_e667d89629bd1137,HEADACHE,0
+PATIENT_84cb0bf3da91f727,VISIT_15ca3b22ae08b60a,VOMITING                                               ,0
+PATIENT_f53cc674f421e112,VISIT_b6d48ce52c02eebd,SINGLE VISIT                                           ,0
+PATIENT_dfadea146922dc69,VISIT_55f0492d5c5473f5,ABNORMAL GROWTH  PVCS ASSESS FOR LGE AND ASSESS CORONAR,0
+PATIENT_27c9dfff713479f2,VISIT_6f9cde747a6a18b6,CLINIC VISIT                                           ,0
+PATIENT_209356ddcf1057bc,VISIT_108bf080a514282d,CLINIC VISIT                                           ,0
+PATIENT_7f5213129b9427de,VISIT_3511b7e388217e9c,CLINIC VISIT                                           ,0
+PATIENT_020d598f11127b3e,VISIT_a87bed333bb5927a,FND,0
+PATIENT_4339037a44428892,VISIT_1763b1b8d805c937,"FEVER, SOB, COUGH                                      ",0
+PATIENT_278dd6d264e40b30,VISIT_a8c24760881542fd,R10.84 R53.83 M79.10                                   ,0
+PATIENT_6e0fc5639ef9bc02,VISIT_cc54d1370aa7db84,SINGLE VISIT                                           ,0
+PATIENT_d4e58cb5bf3657b4,VISIT_8db78b39e0fd49e0,SINGLE VISIT                                           ,0
+PATIENT_eb4a77567ffe73cb,VISIT_8c6a3188d8654efa,RIGHT ANKLE PAIN                                       ,0
+PATIENT_9445397a947d3fc8,VISIT_2d83f41aa75c8138,LABWORK                                                ,0
+PATIENT_94d8c81eee3a5352,VISIT_0ca39ad9d26e4382,RADIOLOGY EXAM                                         ,0
+PATIENT_b3379f2390b75069,VISIT_ecc434f5e0cf9254,RADIOLOGY EXAM                                         ,0
+PATIENT_c415d3227ad160c1,VISIT_a33ed62ba55e9333,DIABETES EDUCATION                                     ,0
+PATIENT_f94ac684fed65173,VISIT_5b0b769084ba5e01,SINGLE VISIT                                           ,0
+PATIENT_0223397125d834d2,VISIT_6bfb9204d67f967e,CLINIC VISIT                                           ,0
+PATIENT_0193298cbca41fac,VISIT_56a0338e06de5346,OFFICE VISIT                                           ,0
+PATIENT_7f5213129b9427de,VISIT_e4b52d733728c5fb,CLINIC VISIT                                           ,0
+PATIENT_73349248381dd8f3,VISIT_c87c782164b33ee4,CHEEK SWELLING                                         ,0
+PATIENT_43af3b0d9799cd40,VISIT_2ff7701d23a9f909,RABIES VACCINE                                         ,0
+PATIENT_4a06e624d3dfb620,VISIT_d8b896b096639f03,FEVER                                                  ,0
+PATIENT_c7d84fd9d2ba9e78,VISIT_9b3aa472a0708059,HEADACHE                                               ,0
+PATIENT_d488348ee1a96567,VISIT_92d2eda3ab76b2c2,"L83, E78.5, R63.5, E88.819, R53.82                     ",0
+PATIENT_69fc5714a5d55a49,VISIT_eaf63c9121131ab7,CLINIC VISIT                                           ,0
+PATIENT_882dfeae6f046e09,VISIT_5b9e1c0a7e776dc8,LABWORK                                                ,0
+PATIENT_58da7a96f7ba38a9,VISIT_668b4bd1b28c7ee2,SINGLE VISIT                                           ,0
+PATIENT_17c565f300365a5a,VISIT_f7d0751db56c0b87,CLINIC VISIT                                           ,0
+PATIENT_dfadea146922dc69,VISIT_6e013178951fd219,CLINIC VISIT                                           ,0
+PATIENT_6ee4c0bef3c768bf,VISIT_625751a453a6cdc5,FINGER INJ                                             ,0
+PATIENT_e95118814919a660,VISIT_1f61d175429fbbc3,SINGLE VISIT                                           ,0
+PATIENT_7ba85962b9a3bb1a,VISIT_c9c530f9d5de5137,SINGLE VISIT                                           ,0
+PATIENT_d488348ee1a96567,VISIT_c7119507fadf4919,"H53.9, H53.15, R53.83                                  ",0
+PATIENT_9445397a947d3fc8,VISIT_ad84ad89a1c37f90,SNORING                                                ,0
+PATIENT_bdad90d1a4228001,VISIT_942698b0c30febd2,MENTAL HEALTH                                          ,0
+PATIENT_73c062fd8b83c862,VISIT_77de15a7afb21394,MENTAL HEALTH EVALUATION                               ,0
+PATIENT_bc8df5a6a9d9dea7,VISIT_b0c697a5716fdb23,L SIDE PAIN                                            ,0
+PATIENT_202136606ccf0fdb,VISIT_afe099f2a506e91f,CHI                                                    ,0
+PATIENT_867209a3cbc33482,VISIT_4e3fa4827ef39efb,CLINIC VISIT                                           ,0
+PATIENT_4a06e624d3dfb620,VISIT_0b4924af60501cc1,FOOT SPRAIN                                            ,0
+PATIENT_94d8c81eee3a5352,VISIT_475a0744ba87e1d1,CLINIC VISIT                                           ,0
+PATIENT_d8225d32408b3cb7,VISIT_d760edfef2a5b08d,DYSPHAGIA                                              ,0
+PATIENT_e29fdd424aec257f,VISIT_71a47ec7540c87b9,CLINIC VISIT                                           ,0
+PATIENT_882dfeae6f046e09,VISIT_7aa44a64770badf1,LABWORK                                                ,0
+PATIENT_1b1cd3e0cbac52a6,VISIT_5492f3e9767dbc5b,CLINIC VISIT                                           ,0
+PATIENT_0b43dd997f1926c7,VISIT_60d3aaa99f619914,CLINIC VISIT                                           ,0
+PATIENT_d488348ee1a96567,VISIT_dd18e14b60a5bc71,LABWORK                                                ,0
+PATIENT_3db1db45b9bb3e73,VISIT_f9bff3dde8acab71,EARLY SATIETY NAUSEA                                   ,0
+PATIENT_9022d00da8532c10,VISIT_fba4b28de41d7a4f,EAR PAIN                                               ,0
+PATIENT_6e53476b654b0b1e,VISIT_3d7ab263b6a4ff74,FEVER                                                  ,0
+PATIENT_f828b724cb31be2b,VISIT_b028111ec08d365c,LABWORK                                                ,0
+PATIENT_739a6f5939cef253,VISIT_eb8a622d32a97aea,SINGLE VISIT                                           ,0
+PATIENT_0193298cbca41fac,VISIT_44619ecd237d9c34,OFFICE VISIT                                           ,0
+PATIENT_a0f534f80303b0ce,VISIT_13490e94aa968c9c,EEG VISIT                                              ,0
+PATIENT_c7d84fd9d2ba9e78,VISIT_51e9d1ae5ce65807,"DIZZINESS, VOMITING",0
+PATIENT_64e5e3fb2156c7de,VISIT_912d44b8ecf0a2d5,LIP SWELLING                                           ,0
+PATIENT_c415d3227ad160c1,VISIT_e3e5cb21702b32c2,CLINIC VISIT                                           ,0
+PATIENT_4bccc63d4f4422ea,VISIT_4e365cd380d498e7,RADIOLOGY EXAM                                         ,0
+PATIENT_c415d3227ad160c1,VISIT_d3e029d21e6690d9,SINGLE VISIT                                           ,0
+PATIENT_f05f247359bce984,VISIT_6f95e10fb8ab1e35,RADIOLOGY EXAM                                         ,0
+PATIENT_73349248381dd8f3,VISIT_11bf0dd1c872a981,RADIOLOGY EXAM                                         ,0
+PATIENT_c3ff41da4760eb90,VISIT_fa5e878f29c2bb33,SINGLE VISIT                                           ,0
+PATIENT_3ecc2822a16e1afb,VISIT_1712da34c7c81dca,R79.89                                                 ,0
+PATIENT_7a8d5fc7d0648432,VISIT_d2a5b5a8a108e95a,SINGLE VISIT                                           ,0
+PATIENT_882dfeae6f046e09,VISIT_648ce0c66f761e19,RIGHT WRIST PAIN                                       ,0
+PATIENT_6e183b643f26e3f7,VISIT_357f968ea4f0a131,CHRONIC CONSTIPATION STARTING IN EARLY INFANCY  R O MEG,0
+PATIENT_03bd95e5270c59d8,VISIT_dde4e8c577a643de,R ARM INJ                                              ,0
+PATIENT_cf0c33b49b7b5d2b,VISIT_254dd76a9cac707b,39wks DA - FGR/NRFHR,0
+PATIENT_55c2964ba0db2d74,VISIT_1cd446140454ef54,HEADACHES                                              ,0
+PATIENT_5b6a6bd93d947932,VISIT_e9638097fd45eee7,CLINIC VISIT                                           ,0
+PATIENT_27c9dfff713479f2,VISIT_d17a68be35d1cfc5,HEART CENTER VISIT                                     ,0
+PATIENT_202136606ccf0fdb,VISIT_6793909170cb4778,CLINIC VISIT                                           ,0
+PATIENT_bdad90d1a4228001,VISIT_37d8025a85bd64e1,SINGLE VISIT                                           ,0
+PATIENT_d488348ee1a96567,VISIT_2e260fe530b79a29,BINOCULAR VISUAL DISTURBANCE                           ,0
+PATIENT_6082a96130852eba,VISIT_fc0428a326e7f08f,"GLF, HEAD INJU",0
+PATIENT_020d598f11127b3e,VISIT_2319ea566779166b,ABDOMINAL PAIN                                         ,0
+PATIENT_fcc9e9a743d15af2,VISIT_bd7fb7c1e8d8a9a7,CLINIC VISIT                                           ,0
+PATIENT_fa75e046ef827749,VISIT_ee620efb7de1d0ca,SINGLE VISIT                                           ,0
+PATIENT_69be4d38593b254a,VISIT_bc73b9bdd92ce8fa,SINGLE VISIT                                           ,0
+PATIENT_5c6fa33a2464e82c,VISIT_e415a8a85f291f49,RADIOLOGY EXAM                                         ,0
+PATIENT_17c565f300365a5a,VISIT_f3b2579fd134cc96,ENDO TEST UNIT VISIT                                   ,0
+PATIENT_3a8de44bc3aef3c0,VISIT_77681ee45831db08,SINGLE VISIT                                           ,0
+PATIENT_6819dbcd4be23af6,VISIT_73b0e17e3c43f081,SINGLE VISIT                                           ,0
+PATIENT_3c38c6fbb448f255,VISIT_0f25d9355acdd283,RADIOLOGY EXAM                                         ,0
+PATIENT_337d2dd4c899d726,VISIT_c10f18bb3e24f024,RADIOLOGY EXAM                                         ,0
+PATIENT_73c062fd8b83c862,VISIT_04b1ea136a202870,SUICIDAL ATTEMPS                                       ,1
+PATIENT_0193298cbca41fac,VISIT_6f413c4e101098d2,OFFICE VISIT                                           ,0
+PATIENT_34d5d4d87de2fc16,VISIT_fb65bc90b05fbc2a,NUTRITION VISIT                                        ,0
+PATIENT_66dfec85011b367d,VISIT_b64affc304b18d65,ENDO TEST UNIT VISIT                                   ,0
+PATIENT_27c9dfff713479f2,VISIT_c2c03c7f39c35295,CLINIC VISIT                                           ,0
+PATIENT_6bb93368b714fbb0,VISIT_49cbb8f6874918e8,R42                                                    ,0
+PATIENT_e95118814919a660,VISIT_277954d741cc6ece,SINGLE VISIT                                           ,0
+PATIENT_c7d84fd9d2ba9e78,VISIT_3440df4a68877bb4,RADIOLOGY EXAM                                         ,0
+PATIENT_b3379f2390b75069,VISIT_141d8f227f15a2b2,SINGLE VISIT                                           ,0
+PATIENT_2d42622d63a50090,VISIT_008ba55a6519ff06,HEADACHES                                              ,0
+PATIENT_09e141fd0db11fe2,VISIT_8fe3c798b4c00092,RADIOLOGY EXAM                                         ,0
+PATIENT_d488348ee1a96567,VISIT_3c9952f943fbe35e,"L83, E78.5, R63.5                                      ",0
+PATIENT_79a3ce942715b2ea,VISIT_4d27c6ecefb403bc,RADIOLOGY EXAM                                         ,0
+PATIENT_89a4b95fd9a44529,VISIT_6e41f8fcba7c077f,RABIES #4                                              ,0
+PATIENT_7143be23223ce106,VISIT_367276b023af666c,GEN MED                                                ,0
+PATIENT_290b59e0d163bf8e,VISIT_f4ae826a62cc9f09,ABD PAIN                                               ,0
+PATIENT_09c0f024c88026fd,VISIT_cdaf1a9ba5827679,NOSE BLEED                                             ,0
+PATIENT_6f3d7b9828f9c9e3,VISIT_e5303e144f0a60ba,"CHEST PAIN, HEART RACING, SOB, STOMACH PAIN            ",0
+PATIENT_5b6a6bd93d947932,VISIT_41e4dc6114641488,SINGLE VISIT                                           ,0
+PATIENT_51bbca57133a0d3c,VISIT_19b0f6601130bdc7,SHORT STATURE                                          ,0
+PATIENT_69be4d38593b254a,VISIT_6c3502dc9ffca143,ANKLE TRAUMA  OSTEOCHONDRAL INJURY  XRAY DONE  AGE    5,0
+PATIENT_498e4483994cbe75,VISIT_5685d015387ae0d8,POST TA                                                ,0
+PATIENT_09e141fd0db11fe2,VISIT_507cabd49027b853,ANKLE INJ                                              ,0
+PATIENT_5b6a6bd93d947932,VISIT_5094add8869617cd,FEVER                                                  ,0
+PATIENT_acd638a7e6968c9c,VISIT_9cb544f604615763,CLINIC VISIT                                           ,0
+PATIENT_b898a5b1c7201318,VISIT_7cf876b18560ce62,RT FOOT INJURY                                         ,0
+PATIENT_8e3ded3da7e3e671,VISIT_fe77a06fa3c985bc,SWOLLEN EYE-CHRONIC HIVES                              ,0
+PATIENT_505abe1173f45c7c,VISIT_cb13f6163d69fa88,RIGHT WRIST PAIN                                       ,0
+PATIENT_347b0b1f9aeb3027,VISIT_2b36291b98ca2158,SINGLE VISIT                                           ,0
+PATIENT_35395f24990f1466,VISIT_b97432fe63a1718a,FOOT INJ                                               ,0
+PATIENT_09c0f024c88026fd,VISIT_5d6b3a3630e28458,EMS- NOSE BLEED                                        ,0
+PATIENT_741d5eca7a00602c,VISIT_730f8418ea526140,CLINIC VISIT                                           ,0
+PATIENT_dfadea146922dc69,VISIT_10eda33167abf43c,CLINIC VISIT                                           ,0
+PATIENT_69fc5714a5d55a49,VISIT_303d0860068227b5,LABWORK                                                ,0
+PATIENT_69fc5714a5d55a49,VISIT_94e8da58c268221d,SINGLE VISIT                                           ,0
+PATIENT_1d9a8c11f1b47630,VISIT_82ea161391b42968,EXPRESSCARE NORTH                                      ,0
+PATIENT_c415d3227ad160c1,VISIT_40eef6fe0efdc9ff,HIP BONE DISLOCATED                                    ,0
+PATIENT_7a8d5fc7d0648432,VISIT_aa55f2e232cb4a6b,GEN MED                                                ,0
+PATIENT_55c828fb70f414de,VISIT_c08526b1a9584268,...,0
+PATIENT_020d598f11127b3e,VISIT_0fc6ed4e2501503a,AMS,0
+PATIENT_7143be23223ce106,VISIT_0f4d6e2c495660ed,SINGLE VISIT                                           ,0
+PATIENT_4a2927e3022a8519,VISIT_45c471393830681d,CLINIC VISIT                                           ,0
+PATIENT_d9d2a5d67f6dee68,VISIT_9f65e4b8a96dcf07,CLINIC VISIT                                           ,0
+PATIENT_1d9a8c11f1b47630,VISIT_6696c8b17087410d,GEN MED                                                ,0
+PATIENT_7a8d5fc7d0648432,VISIT_f1a2f2fb5179783c,EMS BURNS/FROST BITE TX,0
+PATIENT_7ba85962b9a3bb1a,VISIT_5a77ee7af639c2c1,SINGLE VISIT                                           ,0
+PATIENT_e1207578af21e786,VISIT_6f28a4757dca3e47,R63.5                                                  ,0
+PATIENT_e66cb39341d8718c,VISIT_02193f3f362baa77,L WRIST PAIN/INJ                                       ,0
+PATIENT_20970c6ca10a5828,VISIT_e9f1cace1a338202,ABNORMAL AORTIC COARCTATION  S P COARCTATION STENT     ,0
+PATIENT_42ba34edb37003cd,VISIT_c6a7af350a40cc94,LABWORK                                                ,0
+PATIENT_c7d84fd9d2ba9e78,VISIT_1e67cd1733354f2c,SINGLE VISIT                                           ,0
+PATIENT_0193298cbca41fac,VISIT_4f99242a9bc1c0b6,OFFICE VISIT                                           ,0
+PATIENT_0193298cbca41fac,VISIT_4a49ff9990a10f8d,OFFICE VISIT                                           ,0
+PATIENT_c467cbb7fe9fc288,VISIT_111a4dc2eb32ca30,RADIOLOGY EXAM                                         ,0
+PATIENT_202136606ccf0fdb,VISIT_00a874f2bb14cd3e,CLINIC VISIT                                           ,0
+PATIENT_074af641f45d8f03,VISIT_2fe380b58e290110,SINGLE VISIT                                           ,0
+PATIENT_d8225d32408b3cb7,VISIT_552c0f9f2a99e5d3,RT PINKY INJURY                                        ,0
+PATIENT_0193298cbca41fac,VISIT_ee37c7b8f3f52f14,OFFICE VISIT                                           ,0
+PATIENT_074af641f45d8f03,VISIT_275eceafebf5cfba,ADENOID HYPERTROPHY                                    ,0
+PATIENT_780802dfd0e911fe,VISIT_5a5cad26f015b64a,R06.02                                                 ,0
+PATIENT_9a4f0014dc77bce8,VISIT_a9262c00675de9cc,X RAY                                                  ,0
+PATIENT_c415d3227ad160c1,VISIT_3bb99ec2c8bf488e,VOIDING DYSFUNCTION  CONNECTIVE TISSUE DISORDER  ABNORM,0
+PATIENT_d319d82c05777f5d,VISIT_d39673f287144d07,CLINIC VISIT                                           ,0
+PATIENT_d76c7be61d0705c7,VISIT_2ee92d1ba8a0ec7a,SINGLE VISIT                                           ,0
+PATIENT_1a32aed5cded0a07,VISIT_614cd7167b98f80f,FALL/HEAD INJ                                          ,0
+PATIENT_e73753e74221d3aa,VISIT_af40b2e7bd05aa47,SINGLE VISIT                                           ,0
+PATIENT_3c38c6fbb448f255,VISIT_303e8ee517114f5e,LEFT KNEE PAIN                                         ,0
+PATIENT_fe2635daae96e278,VISIT_d3efb204af363e04,LEFT KNEE PAIN                                         ,0
+PATIENT_202136606ccf0fdb,VISIT_9eae6738ec1b02ad,CLINIC VISIT                                           ,0
+PATIENT_1ac2c4909366750d,VISIT_48f52c557f77cbc0,HIT ON BIKE                                            ,0
+PATIENT_85da1dbae7cdad8b,VISIT_45f71d16c1c0ac06,FLU SYMPTOMS AND DEHYDRATED                            ,0
+PATIENT_8b2d2c01a2b704c2,VISIT_1ac3725d6c849f91,back  pain,0
+PATIENT_1a5cdb1874722aec,VISIT_11e193449bcdbd7c,CHIARI I MALFORMATION                                  ,0
+PATIENT_1d9a8c11f1b47630,VISIT_4ce739bec026c809,M79.644                                                ,0
+PATIENT_12e2a423c1a03fc0,VISIT_b3024fd0b8bfd181,SINGLE VISIT                                           ,0
+PATIENT_69fc5714a5d55a49,VISIT_ed85246508b37bc0,CLINIC VISIT                                           ,0
+PATIENT_79a3ce942715b2ea,VISIT_db37d3722c537241,CLINIC VISIT                                           ,0
+PATIENT_69fc5714a5d55a49,VISIT_975b89d33c0addc9,CLINIC VISIT                                           ,0
+PATIENT_42ba34edb37003cd,VISIT_fbd55114d98f4f46,LABWORK                                                ,0
+PATIENT_94d8c81eee3a5352,VISIT_d25141ad5f153a1f,RADIOLOGY EXAM                                         ,0
+PATIENT_e73753e74221d3aa,VISIT_2a12c728a6cd721b,GEN MED                                                ,0
+PATIENT_50ed1ec650e8abb6,VISIT_76e2af61b8705e3e,BLOOD IN SPUTUM/HIGH HR,0
+PATIENT_b7e3620906bd6e7d,VISIT_392332e83a864c4a,COUGH/ASTHMA                                           ,0
+PATIENT_c415d3227ad160c1,VISIT_0a3a0b2e09ee2a77,SINGLE VISIT                                           ,0
+PATIENT_1a5cdb1874722aec,VISIT_497fa909eb779e81,CLINIC VISIT                                           ,0
+PATIENT_7ba85962b9a3bb1a,VISIT_93a0b50ef876f21f,RADIOLOGY EXAM                                         ,0
+PATIENT_9a4f0014dc77bce8,VISIT_4a0ea41a80228455,EXPRESSCARE EAST                                       ,0
+PATIENT_a1de4d30157790f3,VISIT_0cc1a4c9cf7fee49,EXP CARE (DEPO SHOT)                                   ,0
+PATIENT_dfadea146922dc69,VISIT_8708ee7c41aaa669,CLINIC VISIT                                           ,0
+PATIENT_d488348ee1a96567,VISIT_29d73bb1b4e4fc70,SINGLE VISIT                                           ,0
+PATIENT_ec1163cdc8b9eba3,VISIT_7a8f5ac72f4d0ec0,"R63.4, R55, R23.1                                      ",0
+PATIENT_7143be23223ce106,VISIT_b9885cc425049aac,EEG VISIT                                              ,0
+PATIENT_0193298cbca41fac,VISIT_663a35cefb4b7796,OFFICE VISIT                                           ,0
+PATIENT_074af641f45d8f03,VISIT_4d7b064e14e1a34e,SINGLE VISIT                                           ,0
+PATIENT_978519b40592da6d,VISIT_310dd387af4852de,APPENDICITIS                                           ,0
+PATIENT_dfadea146922dc69,VISIT_37a0a1b5e932c48a,CHEST PAIN/HEART RATE                                  ,0
+PATIENT_d319d82c05777f5d,VISIT_28ebb698e4e1df75,RADIOLOGY EXAM                                         ,0
+PATIENT_eac59bb5858e18d2,VISIT_c2f67fcbc497d586,LABWORK                                                ,0
+PATIENT_eb4a77567ffe73cb,VISIT_9d4e3bc1ad8f5867,SINGLE VISIT                                           ,0
+PATIENT_561565b055c0ec28,VISIT_31f20ffe45808dd1,SV SINGLE VISIT                                        ,0
+PATIENT_0b43dd997f1926c7,VISIT_6e943dcce5af5dd3,COSNTIPATION                                           ,0
+PATIENT_84cb0bf3da91f727,VISIT_c5ff59abf32888d6,CLINIC VISIT                                           ,0
+PATIENT_8b2d2c01a2b704c2,VISIT_3a35697a237864c0,LABWORK                                                ,0
+PATIENT_7a8d5fc7d0648432,VISIT_1575b61eb09bbbf1,SINGLE VISIT                                           ,0
+PATIENT_f635c588e8d95ad4,VISIT_b7e8bbb618941117,SINGLE VISIT                                           ,0
+PATIENT_4a98a3a805f87ed3,VISIT_168304f56e0c8e89,HEAD INJURY,0
+PATIENT_68c54b29b066f42c,VISIT_f9e3c8553d0be41f,SINGLE VISIT                                           ,0
+PATIENT_5c6fa33a2464e82c,VISIT_43f5709c6048be6a,RADIOLOGY EXAM                                         ,0
+PATIENT_8c246ac03a9abc28,VISIT_74d8f85c7fae5cac,NEUROLOGIC COMPLAINT                                   ,0
+PATIENT_79a3ce942715b2ea,VISIT_f7d36433fec3f2bc,INJURED SHOULDER                                       ,0
+PATIENT_09e141fd0db11fe2,VISIT_e335b1889ecb3dd8,RADIOLOGY EXAM                                         ,0
+PATIENT_c7d84fd9d2ba9e78,VISIT_2487a80cf1ab7486,SINGLE VISIT                                           ,0
+PATIENT_42aa7b386339f939,VISIT_1e1b722d74099a53,CLINIC VISIT                                           ,0
+PATIENT_f828b724cb31be2b,VISIT_59b7673b1a4006dc,CLINIC VISIT                                           ,0
+PATIENT_6e183b643f26e3f7,VISIT_01cd43974505ccd4,BOWEL COMPLAINT                                        ,0
+PATIENT_69be4d38593b254a,VISIT_0db3992e8c42ce39,EXPRESSCARE EAST                                       ,0
+PATIENT_6d6d2d6c81cb367f,VISIT_2f281db5a7ec3881,SINGLE VISIT                                           ,0
+PATIENT_d319d82c05777f5d,VISIT_ee262aa5eaaaf3aa,RADIOLOGY EXAM                                         ,0
+PATIENT_69fc5714a5d55a49,VISIT_3058fa184b584a6a,CLINIC VISIT                                           ,0
+PATIENT_9da19fb5584b5d9b,VISIT_c6f24ff832620a18,ASTHMA ATTACK,0
+PATIENT_4339037a44428892,VISIT_9d6d949b527ee568,RO ABCESS                                              ,0
+PATIENT_35395f24990f1466,VISIT_1cd8d672b7cdda98,TESTICULAR PAIN                                        ,0
+PATIENT_d319d82c05777f5d,VISIT_e9fc29392ff6c58d,RADIOLOGY EXAM                                         ,0
+PATIENT_27c9dfff713479f2,VISIT_0142eeccac71a509,SLEEP LAB VISIT                                        ,0
+PATIENT_16e3e1594d651924,VISIT_367ac207a03e098a,CLINIC VISIT                                           ,0
+PATIENT_dfadea146922dc69,VISIT_96ea6e61ecc8b1ed,CLINIC VISIT                                           ,0
+PATIENT_2264277319ae446c,VISIT_dfaf5a8f22c02293,FINGER INJURY RIGHT                                    ,0
+PATIENT_830261adf073ada0,VISIT_cda9237d32645350,CLINIC VISIT                                           ,0
+PATIENT_dbc8e5bd6d6fe20e,VISIT_6d5269ce22ef829d,SINGLE VISIT                                           ,0
+PATIENT_312117af74869055,VISIT_df8af931b6ca8480,E05.00                                                 ,0
+PATIENT_c415d3227ad160c1,VISIT_0f441fc39c7c0a96,SINGLE VISIT                                           ,0
+PATIENT_bc8df5a6a9d9dea7,VISIT_2cb67ceb5f9870f2,RADIOLOGY EXAM                                         ,0
+PATIENT_9a4f0014dc77bce8,VISIT_a3e3d1ef4079d9e9,MALFORMATION OF URACHUS,0
+PATIENT_6d6d2d6c81cb367f,VISIT_3cbf59b92864b162,GROIN PAIN                                             ,0
+PATIENT_f3a79c6afe8fdaf6,VISIT_41fde6d12535f30f,HEADACHE                                               ,0
+PATIENT_69be4d38593b254a,VISIT_5449ba2b81ab471d,ABD PAIN                                               ,0
+PATIENT_fe2635daae96e278,VISIT_58deb6fc710c3101,LABWORK                                                ,0
+PATIENT_8b2d2c01a2b704c2,VISIT_c1535d80e3a51842,CLINIC VISIT                                           ,0
+PATIENT_741d5eca7a00602c,VISIT_887512b7b0036b29,CONSTIPATION                                           ,0
+PATIENT_c467cbb7fe9fc288,VISIT_9792d488fb53116f,RADIOLOGY EXAM                                         ,0
+PATIENT_09c0f024c88026fd,VISIT_bd55eeda8c515653,CLINIC VISIT                                           ,0
+PATIENT_e29fdd424aec257f,VISIT_b7dfa5121f08ab42,NECK/HEAD INJ,0
+PATIENT_020d598f11127b3e,VISIT_c2fa71995ac0abfc,EMS SZ                                                 ,0
+PATIENT_c415d3227ad160c1,VISIT_35288cc3342615b5,SCOLIOSIS                                              ,0
+PATIENT_90c97537ea008f8a,VISIT_b0fee999200f9f04,SINGLE VISIT                                           ,0
+PATIENT_4c1d61a7e91af7df,VISIT_f1b029283274044c,RADIOLOGY EXAM                                         ,0
+PATIENT_5c6fa33a2464e82c,VISIT_38d21ab019d55972,WITH 3D RECONSTRUCTION  ASSESS HEALING  CLOSED DISPLACE,0
+PATIENT_ff35cfc72bf51fca,VISIT_b2b512fbc402cc6c,CLINIC VISIT                                           ,0
+PATIENT_ae42107d93e697c3,VISIT_f78e8559b98d113f,RADIOLOGY EXAM                                         ,0
+PATIENT_a07c7511b1eb8ea2,VISIT_d04ff00c5c639dc4,RADIOLOGY EXAM                                         ,0
+PATIENT_2dc802f9aac58d31,VISIT_9b46f17251b169e1,RT. SHOULDER PAIN,0
+PATIENT_fcc9e9a743d15af2,VISIT_8197d72eca15c572,SINGLE VISIT                                           ,0
+PATIENT_1b1cd3e0cbac52a6,VISIT_456b7bc6539a1e90,CLINIC VISIT                                           ,0
+PATIENT_63a762fcddc7012f,VISIT_39d7cf14bd3b7174,"BLOOD DRAW N91.1 CHAN, SERENA                          ",0
+PATIENT_4bccc63d4f4422ea,VISIT_9f1ab4154ccad493,RADIOLOGY EXAM                                         ,0
+PATIENT_202136606ccf0fdb,VISIT_951ffb15737e8b8b,HEAD INJURY                                            ,0
+PATIENT_9af12a1e1e215507,VISIT_f4c23b399149eb4a,CLINIC VISIT                                           ,0
+PATIENT_f635c588e8d95ad4,VISIT_65317eba4019e7e7,CLINIC VISIT                                           ,0
+PATIENT_c536803bd83b32a4,VISIT_f8e6efbaf90d371d,CLINIC VISIT                                           ,0
+PATIENT_eac59bb5858e18d2,VISIT_a55c51bbd54e3f6c,SINGLE VISIT                                           ,0
+PATIENT_d16a8f47fc403417,VISIT_406ac001ecee61b6,RADIOLOGY EXAM                                         ,0
+PATIENT_eb4a77567ffe73cb,VISIT_b219d5ac1f36ef7c,SINGLE VISIT                                           ,0
+PATIENT_3db1db45b9bb3e73,VISIT_27b723e73c82a2bd,CLINIC VISIT                                           ,0
+PATIENT_c415d3227ad160c1,VISIT_0eb123741d36bbf7,EEG VISIT                                              ,0
+PATIENT_4a2927e3022a8519,VISIT_b300653b52c22cd5,ABDOMINAL PAIN IN MALE PEDIATRIC PATIENT               ,0
+PATIENT_3ecc2822a16e1afb,VISIT_581f63818e7735a6,SINGLE VISIT                                           ,0
+PATIENT_88c4fdf4325ea3d1,VISIT_181ea1a48f63e357,CALIFLOWER RGHT EAR                                    ,0
+PATIENT_0845d410f578f31f,VISIT_d038861248e27ec3,M25.572                                                ,0
+PATIENT_eb4a77567ffe73cb,VISIT_c5925c025103a264,SINGLE VISIT                                           ,0
+PATIENT_73c062fd8b83c862,VISIT_ad7f99a42ac0961e,PHYS EVALUATION FROM KEYSTONE                          ,0
+PATIENT_17c565f300365a5a,VISIT_deed2fab961db298,SINGLE VISIT                                           ,0
+PATIENT_6e183b643f26e3f7,VISIT_2d4c6ac83e0358d4,CHRONIC CONSTIPATION WITH OVERFLOW INCONTINENCE        ,0
+PATIENT_51265320054fef01,VISIT_c42fc1d2387d0e03,ECHO VISIT                                             ,0
+PATIENT_3db1db45b9bb3e73,VISIT_71103e0b86afe935,RADIOLOGY EXAM                                         ,0
+PATIENT_f2a4e5b56c12422c,VISIT_2f72db73499a5b28,"M79.604, M79.605                                       ",0
+PATIENT_8c246ac03a9abc28,VISIT_133165bbb1894cbe,TINGLING IN ARMS IN LEGS                               ,0
+PATIENT_741d5eca7a00602c,VISIT_f9ddb2e398bbee06,GEN MED                                                ,0
+PATIENT_d488348ee1a96567,VISIT_680cf350ba3fbb31,OBESITY                                                ,0
+PATIENT_9cf1435f1d1215f2,VISIT_0f02092907e5b677,CLINIC VISIT                                           ,0
+PATIENT_7ba85962b9a3bb1a,VISIT_8a92a6fc41127fd9,SINGLE VISIT                                           ,0
+PATIENT_fa75e046ef827749,VISIT_dedfd4c532834574,SINGLE VISIT                                           ,0
+PATIENT_6f3d7b9828f9c9e3,VISIT_a3f1c3eeac53ec8e,201,0
+PATIENT_7143be23223ce106,VISIT_d4fa6307e20a3b59,EEG VISIT                                              ,0
+PATIENT_143c42c994625c33,VISIT_e382c8973740cb62,SINGLE VISIT                                           ,0
+PATIENT_741d5eca7a00602c,VISIT_a977586f803a1c56,GASTROSTOMY IN PLACE  BLOATING  GT FED ONLY  TAKING KAT,0
+PATIENT_69fc5714a5d55a49,VISIT_c88d956a695a04a8,SINGLE VISIT                                           ,0
+PATIENT_cf1d2846c2cc3454,VISIT_66982651b2092620,SINGLE VISIT                                           ,0
+PATIENT_94d8c81eee3a5352,VISIT_baf8101b22cc62c0,HUMERAL HEAD FRACTURE                                  ,0
+PATIENT_6d2e5530dbbecd50,VISIT_8e322ef2aad17650,EMS FRACTURE,0
+PATIENT_d319d82c05777f5d,VISIT_a29e0dbbbc987a45,RADIUS ULNA FX                                         ,0
+PATIENT_eb60d95f417f7413,VISIT_9e3529eadb5641fd,RADIOLOGY EXAM                                         ,0
+PATIENT_0193298cbca41fac,VISIT_1369a57e57bb275d,OFFICE VISIT                                           ,0
+PATIENT_963b62d78b37c385,VISIT_860c523119384ebd,CLINIC VISIT                                           ,0
+PATIENT_312117af74869055,VISIT_474df5bec75da460,CLINIC VISIT                                           ,0
+PATIENT_69fc5714a5d55a49,VISIT_9bbbbba02500d6aa,CLINIC VISIT                                           ,0
+PATIENT_13be813aa3a75d87,VISIT_da6c47929d91368d,ECHO VISIT                                             ,0
+PATIENT_eb4a77567ffe73cb,VISIT_1927f0da8adfdf9f,RADIOLOGY EXAM                                         ,0
+PATIENT_dcbc6632e9128e08,VISIT_c5f3ddaa19ff9e8a,STOMACHACHE,0
+PATIENT_202136606ccf0fdb,VISIT_fbb80b3cc55f320d,BACK PAIN                                              ,0
+PATIENT_6c2d80bad58879f3,VISIT_65750c3efbc55eaf,RADIOLOGY EXAM                                         ,0
+PATIENT_1c8844a496ae73e2,VISIT_0e12c207962550d0,LABWORK                                                ,0
+PATIENT_69fc5714a5d55a49,VISIT_bf07629cfe4828a0,CLINIC VISIT                                           ,0
+PATIENT_6c2d80bad58879f3,VISIT_17d6198424049365,RADIOLOGY EXAM                                         ,0
+PATIENT_7ba85962b9a3bb1a,VISIT_a250987a026a93eb,CHI                                                    ,0
+PATIENT_cf0c33b49b7b5d2b,VISIT_225d55783691925c,hand wound,0
+PATIENT_e66cb39341d8718c,VISIT_84afeb3b1c6addaf,NEEDS XRAY ON FINGER                                   ,0
+PATIENT_20a7ed75da094921,VISIT_9bc32b95abad14b5,SINGLE VISIT                                           ,0
+PATIENT_312117af74869055,VISIT_9a5772c278ad88dd,CLINIC VISIT                                           ,0
+PATIENT_4599461d269a8e6e,VISIT_092827a62f8a0466,SINGLE VISIT                                           ,0
+PATIENT_fbfcb699c4454a08,VISIT_25b0dd160c33fa7b,SINGLE VISIT                                           ,0
+PATIENT_bdad90d1a4228001,VISIT_e6134e5355bdaec1,CLINIC VISIT                                           ,0
+PATIENT_0a937b7a204635f4,VISIT_dbf8626e561bbf48,CLINIC VISIT                                           ,0
+PATIENT_6e0fc5639ef9bc02,VISIT_c39e814d8a6e0a7e,SINGLE VISIT                                           ,0
+PATIENT_337d2dd4c899d726,VISIT_3ad36ad42e68a249,"HEADACHES, VOMITING                                    ",0
+PATIENT_aa2ce315cd3fce39,VISIT_ca192932d05d7736,ENDO TEST UNIT VISIT                                   ,0
+PATIENT_0223397125d834d2,VISIT_9fcf5b8b0412cf0d,LABWORK                                                ,0
+PATIENT_1a32aed5cded0a07,VISIT_cb6050c3934bbbea,CLINIC VISIT                                           ,0
+PATIENT_0a97196f6add4c54,VISIT_69ae2a6225cfa85b,R FOOT INJ                                             ,0
+PATIENT_6552d8c1689439d5,VISIT_3dcb09623c5b26e8,ACUTE PAIN OF BOTH SHOULDERS                           ,0
+PATIENT_0223397125d834d2,VISIT_6bff40ea3d463edf,SINGLE VISIT                                           ,0
+PATIENT_69fc5714a5d55a49,VISIT_a1aa13c8b20a7be4,SINGLE VISIT                                           ,0
+PATIENT_312117af74869055,VISIT_09a5080e32f9138e,E05.90                                                 ,0
+PATIENT_1d9a8c11f1b47630,VISIT_7026be61a86b465e,RIGHT HAND PAIN                                        ,0
+PATIENT_69fc5714a5d55a49,VISIT_f4526100de7dd23c,CLINIC VISIT                                           ,0
+PATIENT_6f3d7b9828f9c9e3,VISIT_ffabef2e04b43a15,XX 302 XX                                              ,0
+PATIENT_4a06e624d3dfb620,VISIT_26e6d6aa67833ae0,L ANKLE                                                ,0
+PATIENT_f828b724cb31be2b,VISIT_a3470aa1dd951067,CLINIC VISIT                                           ,0
+PATIENT_9022d00da8532c10,VISIT_4f53f5e5e88b2536,CLINIC VISIT                                           ,0
+PATIENT_143c42c994625c33,VISIT_3209f53023a53a84,CLINIC VISIT                                           ,0
+PATIENT_d7042e0da4d12c95,VISIT_ef5fcc50493f64b2,RADIOLOGY EXAM                                         ,0
+PATIENT_aec319632e06089b,VISIT_d797e49683c1bc21,EYE CLINIC VISIT                                       ,0
+PATIENT_3f78ecd94b661876,VISIT_ae1c6616b8f43864,SINGLE VISIT                                           ,0
+PATIENT_e66cb39341d8718c,VISIT_bca29cd7d88fa137,RT FOOT PAIN/DROPPED WEIGHT ON FOOT                    ,0
+PATIENT_68c54b29b066f42c,VISIT_e2807baa6cda35a2,SINGLE VISIT                                           ,0
+PATIENT_d16a8f47fc403417,VISIT_472ad5eb811215b3,RADIOLOGY EXAM                                         ,0
+PATIENT_d16a8f47fc403417,VISIT_7bf71e663393cf29,RADIOLOGY EXAM                                         ,0
+PATIENT_cf922fc8cdd461aa,VISIT_b6a7e7cc47052618,SINGLE VISIT                                           ,0
+PATIENT_c7d84fd9d2ba9e78,VISIT_71632563e4011aba,SINGLE VISIT                                           ,0
+PATIENT_0193298cbca41fac,VISIT_efe0f9c2b8577f2d,OFFICE VISIT                                           ,0
+PATIENT_69fc5714a5d55a49,VISIT_7671d78b3b937312,CLINIC VISIT                                           ,0
+PATIENT_4285f8108f9b94ca,VISIT_623d1a35511c6088,CLINIC VISIT                                           ,0
+PATIENT_1ac2c4909366750d,VISIT_3c45a38fda2ea6f4,EMS LVL 3 TRAUMA BIKE ACCIDENT                         ,0
+PATIENT_278dd6d264e40b30,VISIT_589783defad0d9c1,EXPRESSCARE NORTH                                      ,0
+PATIENT_c415d3227ad160c1,VISIT_5cabe461741c4cc9,CLINIC VISIT                                           ,0
+PATIENT_dbc8e5bd6d6fe20e,VISIT_f432acad6193d8b6,SINGLE VISIT                                           ,0
+PATIENT_7f5213129b9427de,VISIT_06228422b3713130,CLINIC VISIT                                           ,0
+PATIENT_202136606ccf0fdb,VISIT_19d2a1c1599e76c0,RIGHT WRIST PAIN  2 WEEKS  PAIN IN RIGHT WRIST  OTHER C,0
+PATIENT_6552d8c1689439d5,VISIT_898082f7267fd013,RADIOLOGY EXAM                                         ,0
+PATIENT_eb4a77567ffe73cb,VISIT_e82d044e6ed90440,RADIOLOGY EXAM                                         ,0
+PATIENT_1b1cd3e0cbac52a6,VISIT_a03fd4a61c0d4647,CLINIC VISIT                                           ,0
+PATIENT_290b59e0d163bf8e,VISIT_966e2b769a5f0f51,T & A BLEED                                            ,0
+PATIENT_13be813aa3a75d87,VISIT_44b50f0709286198,RESPIRATORY PROBLEM                                    ,0
+PATIENT_79a3ce942715b2ea,VISIT_a74ea6c584db2672,ARM FX                                                 ,0
+PATIENT_7f9f3430656dc457,VISIT_cd6c18c3c4b8806f,SINGLE VISIT                                           ,0
+PATIENT_0193298cbca41fac,VISIT_db626204b953c7c0,OFFICE VISIT                                           ,0
+PATIENT_81e91c5fccdf5a22,VISIT_275ccb579b42af7a,SINGLE VISIT                                           ,0
+PATIENT_6e183b643f26e3f7,VISIT_a367ed8f6beeda20,CONSTIPATION                                           ,0
+PATIENT_53fec078f67ace8f,VISIT_6d5b3aaa6af4b4d2,CLINIC VISIT                                           ,0
+PATIENT_275f29da1d1adc65,VISIT_ebcc6c61a0dc510f,SINGLE VISIT                                           ,0
+PATIENT_69fc5714a5d55a49,VISIT_a41f6c976cbd2b6f,CLINIC VISIT                                           ,0
+PATIENT_6e53476b654b0b1e,VISIT_c845379ef084bea7,CLINIC VISIT                                           ,0
+PATIENT_b6b54a5e98660893,VISIT_be589caf0e2a235a,CLINIC VISIT                                           ,0
+PATIENT_278dd6d264e40b30,VISIT_eefd8d6f0ec6a8ce,M25.521                                                ,0
+PATIENT_7f9f3430656dc457,VISIT_e9f7e327074232f2,LABWORK                                                ,0
+PATIENT_5400609d2eeec1a2,VISIT_5e26e94e2d739db4,SINGLE VISIT                                           ,0
+PATIENT_505abe1173f45c7c,VISIT_67f037de880fbd6b,R62.51                                                 ,0
+PATIENT_c415d3227ad160c1,VISIT_e69be38901545eef,SLIPPING RIBS   BENIGN JOINT HYPERMOBILIETY SYNDROME   ,0
+PATIENT_81e91c5fccdf5a22,VISIT_fcc2797110e70d9b,SINGLE VISIT                                           ,0
+PATIENT_19b03728904216b2,VISIT_598daeafd3a3f206,CLINIC VISIT                                           ,0
+PATIENT_3c38c6fbb448f255,VISIT_39df292620aa0625,RADIOLOGY EXAM                                         ,0
+PATIENT_e29fdd424aec257f,VISIT_b17a506dcd5f54ce,CLINIC VISIT                                           ,0
+PATIENT_315b7554497b4792,VISIT_8ab3d596bd112c08,SINGLE VISIT                                           ,0
+PATIENT_0193298cbca41fac,VISIT_befec9f7f0ce8f59,OFFICE VISIT                                           ,0
+PATIENT_85da1dbae7cdad8b,VISIT_649adadf4fded7cf,"DIZZY, LIGHT HEADED, POSSIBLE PASSED OUT, NAUSEA       ",0
+PATIENT_c536803bd83b32a4,VISIT_829d0016b384488d,CLINIC VISIT                                           ,0
+PATIENT_c0e7739f2998558c,VISIT_ae3297681fd86255,CLINIC VISIT                                           ,0
+PATIENT_7077b66a9e5758fc,VISIT_c3ee0e1ee7bb2eb3,CLINIC VISIT                                           ,0
+PATIENT_17c565f300365a5a,VISIT_43bf9a9bcc0ce3a7,CLINIC VISIT                                           ,0
+PATIENT_dbc8e5bd6d6fe20e,VISIT_5db9edce7ab84f5e,CLINIC VISIT                                           ,0
+PATIENT_1ac2c4909366750d,VISIT_040f1dbe05d82769,INF ON RIGHT EYE THROWING UP LIGHT HEADED              ,0
+PATIENT_69fc5714a5d55a49,VISIT_051efa3eb367e097,SINGLE VISIT                                           ,0
+PATIENT_35395f24990f1466,VISIT_80b6739307cb1c05,SINGLE VISIT                                           ,0
+PATIENT_5400609d2eeec1a2,VISIT_cd4b99de21734f50,X RAY                                                  ,0
+PATIENT_cdb34293fcd915b1,VISIT_22c06dc13f088b74,RADIOLOGY EXAM                                         ,0
+PATIENT_9a4f0014dc77bce8,VISIT_9c8bda4c3a900ada,CLINIC VISIT                                           ,0
+PATIENT_81e91c5fccdf5a22,VISIT_b234134a5867eadb,CLINIC VISIT                                           ,0
+PATIENT_3ecc2822a16e1afb,VISIT_fb67bdb02d76ad32,CLINIC VISIT                                           ,0
+PATIENT_4339037a44428892,VISIT_907b5c7c4685f96e,SINGLE VISIT                                           ,0
+PATIENT_69fc5714a5d55a49,VISIT_2a6c759de49efd27,CLINIC VISIT                                           ,0
+PATIENT_f2a4e5b56c12422c,VISIT_cb26d834c6023db1,CLINIC VISIT                                           ,0
+PATIENT_f828b724cb31be2b,VISIT_898d9bc80e6becf6,CLINIC VISIT                                           ,0
+PATIENT_361a26593daf3648,VISIT_7386ee3d0f3bd6b9,SINGLE VISIT                                           ,0
+PATIENT_42aa7b386339f939,VISIT_241431b64a126b24,CLINIC VISIT                                           ,0
+PATIENT_13be813aa3a75d87,VISIT_15e130389c0901e8,DENTAL CLINIC VISIT                                    ,0
+PATIENT_3db1db45b9bb3e73,VISIT_4f0efee22e35d9c0,INJURY OF RIGHT ANKLE                                  ,0
+PATIENT_19b03728904216b2,VISIT_05714d2d1b13afda,CLINIC VISIT                                           ,0
+PATIENT_3820bb7ed5469741,VISIT_1c49406b80ebfd0f,XRAY                                                   ,0
+PATIENT_8bbb6ee71377f089,VISIT_f54f90fa3cd43e11,LABWORK                                                ,0
+PATIENT_d76c7be61d0705c7,VISIT_b126071d43f7e361,NOCTURNAL ENURESIS  PLEASE GET PVR                     ,0
+PATIENT_27c9dfff713479f2,VISIT_363d207e7c7b6cbf,CLINIC VISIT                                           ,0
+PATIENT_12d845dd2f77194d,VISIT_f951abfda6884e95,ABD PAIN                                               ,0
+PATIENT_d319d82c05777f5d,VISIT_bae54e51618fd91e,EMS FEVER                                              ,0
+PATIENT_c467cbb7fe9fc288,VISIT_f336df0f4078fee8,MULTIPLE HEREDITY EXOSTOSES                            ,0
+PATIENT_4bccc63d4f4422ea,VISIT_69f409d0534de6af,RADIOLOGY EXAM                                         ,0
+PATIENT_202136606ccf0fdb,VISIT_f540ef686c6b4290,SINGLE VISIT                                           ,0
+PATIENT_06cef45e2a0cfc3a,VISIT_3e4e691fc64686c4,CLINIC VISIT                                           ,0
+PATIENT_42aa7b386339f939,VISIT_2e72efd72cc24820,CLINIC VISIT                                           ,0
+PATIENT_d65085de6c444874,VISIT_987de77e271f60d7,BILATERAL HIP PAIN                                     ,0
+PATIENT_73c062fd8b83c862,VISIT_0921b5e05c2b700a,SUICIDAL THOUGHTS                                      ,0
+PATIENT_4c1d61a7e91af7df,VISIT_9910e7932c31ded9,BONE LESION                                            ,0
+PATIENT_4bac29328ae6d928,VISIT_93ff6e9ed9307e49,SINGLE VISIT                                           ,0
+PATIENT_5c6fa33a2464e82c,VISIT_bdc8d559182f398a,RADIOLOGY EXAM                                         ,0
+PATIENT_e1207578af21e786,VISIT_1e04c449af72e33a,HEADACHE  ANXIETY                                      ,0
+PATIENT_312117af74869055,VISIT_cd059abacc2d034b,M08.80                                                 ,0
+PATIENT_1a5cdb1874722aec,VISIT_583770d0ffe57070,GEN MED                                                ,0
+PATIENT_498e4483994cbe75,VISIT_316e3d58dc861e08,SORE THROAT                                            ,0
+PATIENT_ec1d0a34eb7d60f6,VISIT_4193ea96ef873d74,FINGER LAC,0
+PATIENT_14ccfe374033c64a,VISIT_d550640beeb78a32,SINGLE VISIT                                           ,0
+PATIENT_4af3ec28852c85d5,VISIT_53e7a21688625b1a,LABWORK                                                ,0
+PATIENT_1fdcbf27e7ee24d7,VISIT_9831df517e88a919,FRACTURED FINGER                                       ,0
+PATIENT_0223397125d834d2,VISIT_c4e5f706e4005bab,SINGLE VISIT                                           ,0
+PATIENT_fe2635daae96e278,VISIT_09052353f17fc734,CLINIC VISIT                                           ,0
+PATIENT_7f9f3430656dc457,VISIT_9f6a618834c3d35b,SINGLE VISIT                                           ,0
+PATIENT_ddd322b54447a21d,VISIT_f2f6533c8fb81118,SINGLE VISIT                                           ,0
+PATIENT_020d598f11127b3e,VISIT_02d96efff3a0a22f,EMS OVERHEATED                                         ,0
+PATIENT_e95118814919a660,VISIT_387c04d54dcc4e31,RESP                                                   ,0
+PATIENT_8c246ac03a9abc28,VISIT_e8934aac5e697e7f,"DIZZY, NAUSEA                                          ",0
+PATIENT_9389c4e4f2db4582,VISIT_19bd1e14f700ba9d,finger injury,0
+PATIENT_7f9f3430656dc457,VISIT_78d7eaebf9ae33ce,SINGLE VISIT                                           ,0
+PATIENT_94d8c81eee3a5352,VISIT_56d01879ab22cc56,LUMP ON BACK OF HEAD  LOCALIZED SWELLING  MASS AND LUMP,0
+PATIENT_4bccc63d4f4422ea,VISIT_8233bc4a579982b5,SINGLE VISIT                                           ,0
+PATIENT_0845d410f578f31f,VISIT_f42a9107af2edc05,CLINIC VISIT                                           ,0
+PATIENT_4a06e624d3dfb620,VISIT_f54de6ca201cafe1,CLINIC VISIT                                           ,0
+PATIENT_020d598f11127b3e,VISIT_ed4d9740a46adb21,OFFICE VISIT                                           ,0
+PATIENT_d319d82c05777f5d,VISIT_076a56d36cca6f9a,TIGHT CAST                                             ,0
+PATIENT_8b2d2c01a2b704c2,VISIT_ab4b4d442d7a052a,PNE                                                    ,0
+PATIENT_d5490ae6c63b8314,VISIT_eddc3e2c08f48ecb,HITTING MY HEAD OFF OF A TRUCK CAP HARD.               ,0
+PATIENT_0a856dce44e648ee,VISIT_e8531e6f8263bf4c,"FEVER 104, FACE SWELLING",0
+PATIENT_5c6fa33a2464e82c,VISIT_d1071c798e5c04cc,RADIOLOGY EXAM                                         ,0
+PATIENT_9e83b41a241fa00f,VISIT_f14ff49b82af5f45,SINGLE VISIT                                           ,0
+PATIENT_9af12a1e1e215507,VISIT_4d6cd9bd69e6c2b5,LABWORK                                                ,0
+PATIENT_312117af74869055,VISIT_24984756d7e4bf4a,"E05.00, E61.1                                          ",0
+PATIENT_d76c7be61d0705c7,VISIT_f13f1163a876a86e,CLINIC VISIT                                           ,0
+PATIENT_b898a5b1c7201318,VISIT_f05b7b637b218c9b,EXPRESSCARE NORTH                                      ,0
+PATIENT_9e83b41a241fa00f,VISIT_86b4b751144ccaf6,VOMITING                                               ,0
+PATIENT_81e91c5fccdf5a22,VISIT_7b85541127546eec,CLINIC VISIT                                           ,0
+PATIENT_0193298cbca41fac,VISIT_f23025ac28490914,OFFICE VISIT                                           ,0
+PATIENT_5c46ea9d1a5a1e45,VISIT_f2cffef336bc3572,SINGLE VISIT                                           ,0
+PATIENT_074af641f45d8f03,VISIT_6890d98c65f2a119,CLINIC VISIT                                           ,0
+PATIENT_eb4a77567ffe73cb,VISIT_c1428a18eced5ef4,RIGHT TIBIA INTRAMEDUALLARY NAILING                    ,0
+PATIENT_7143be23223ce106,VISIT_33937a00f8c9d94b,EPILEPSY                                               ,0
+PATIENT_55c828fb70f414de,VISIT_633810dba6e067d6,CHI                                                    ,0
+PATIENT_eb4a77567ffe73cb,VISIT_f240f88e5a20ce51,SINGLE VISIT                                           ,0
+PATIENT_94d8c81eee3a5352,VISIT_1b02ccd14cc886fc,CLINIC VISIT                                           ,0
+PATIENT_94d8c81eee3a5352,VISIT_08a1e4ee502f25f4,CLINIC VISIT                                           ,0
+PATIENT_1b091ebe373f7f1e,VISIT_c579c2e945ecd478,EMS LEVEL 3                                            ,0
+PATIENT_0193298cbca41fac,VISIT_8a8ee6f92c680947,OFFICE VISIT                                           ,0
+PATIENT_7dfd6c4d373695d9,VISIT_ed51218c447a7a3e,J02.9                                                  ,0
+PATIENT_3ecc2822a16e1afb,VISIT_d84d7b976f603f81,E06.3 R74.8 R74.01                                     ,0
+PATIENT_4af3ec28852c85d5,VISIT_eef56c1c4b2f8120,CLINIC VISIT                                           ,0
+PATIENT_eb4a77567ffe73cb,VISIT_8f2b8fbde82e0397,SINGLE VISIT                                           ,0
+PATIENT_c415d3227ad160c1,VISIT_35d08d53dc256786,SINGLE VISIT                                           ,0
+PATIENT_4339037a44428892,VISIT_fb4150b120a4e483,HEADACHE AFTER HITTINGHEAD                             ,0
+PATIENT_c415d3227ad160c1,VISIT_44c8965d75731441,SINGLE VISIT                                           ,0
+PATIENT_7f5213129b9427de,VISIT_b8794c3f0552e646,CLINIC VISIT                                           ,0
+PATIENT_3ecc2822a16e1afb,VISIT_10e2ef7cc5a284c5,R76.8                                                  ,0
+PATIENT_94d8c81eee3a5352,VISIT_aeb6c9e115b105ca,RT SHOULDER PAIN                                       ,0
+PATIENT_020d598f11127b3e,VISIT_f47db14c1ec47096,"NEAR SYNCOPE, INFECTION                                ",0
+PATIENT_f53e2b20bc02a654,VISIT_2a9af5bf97e106fa,EMS LEFT KNEE PAIN                                     ,0
+PATIENT_2785764f94b1f3b8,VISIT_5c2bdcccc32c5dd3,CLINIC VISIT                                           ,0
+PATIENT_9af12a1e1e215507,VISIT_0c2a5bc0e1bbcbb0,ELEVATED LFT S                                         ,0
+PATIENT_dfadea146922dc69,VISIT_b5a3063cf6d4877d,CLINIC VISIT                                           ,0
+PATIENT_e66cb39341d8718c,VISIT_b775dd06cff70a4d,RADIOLOGY EXAM                                         ,0
+PATIENT_dbc8e5bd6d6fe20e,VISIT_b578a62b302bb6fc,SINGLE VISIT                                           ,0
+PATIENT_3ecc2822a16e1afb,VISIT_57332e0aca9ae2f5,E06.3                                                  ,0
+PATIENT_dfadea146922dc69,VISIT_935968e7dfbef7df,SINGLE VISIT                                           ,0
+PATIENT_3db1db45b9bb3e73,VISIT_1b610e13e5b92b89,EXPRESSCARE NORTH                                      ,0
+PATIENT_fbfcb699c4454a08,VISIT_9348eb6996278e62,RADIOLOGY EXAM                                         ,0
+PATIENT_40f12e767f42d3b1,VISIT_582c909139fab950,HIDRADENITIS                                           ,0
+PATIENT_4a06e624d3dfb620,VISIT_6d83045d35577ede,ABD PAIN                                               ,0
+PATIENT_f05f247359bce984,VISIT_7b145464bf9f2780,INGESTION                                              ,0
+PATIENT_074af641f45d8f03,VISIT_ebf6481ed3b15b9d,RADIOLOGY EXAM                                         ,0
+PATIENT_202136606ccf0fdb,VISIT_f89c083e21c083df,RADIOLOGY EXAM                                         ,0
+PATIENT_81e91c5fccdf5a22,VISIT_9f3bc445b6a34abb,LABWORK                                                ,0
+PATIENT_f635c588e8d95ad4,VISIT_52578c1ffc581ef5,SINGLE VISIT                                           ,0
+PATIENT_e3b6d4b896edc492,VISIT_32ea95a0b4921302,SINGLE VISIT                                           ,0
+PATIENT_fcc9e9a743d15af2,VISIT_98e943c69c58ccef,CLINIC VISIT                                           ,0
+PATIENT_c3ae497ebdf27b49,VISIT_28961ff2cbb38730,CLINIC VISIT                                           ,0
+PATIENT_290b59e0d163bf8e,VISIT_c338f20c68652311,EMS ALLERGIC RX                                        ,0
+PATIENT_f828b724cb31be2b,VISIT_6244f702653fefad,CLINIC VISIT                                           ,0
+PATIENT_edf4247c0914748d,VISIT_f83e77e90adf8351,RADIOLOGY EXAM                                         ,0
+PATIENT_202136606ccf0fdb,VISIT_7268bb16e17d6030,SINGLE VISIT                                           ,0
+PATIENT_b6b54a5e98660893,VISIT_7862efdc688b8523,EVAL FOR FIBULA LESION FOUND ON XRAY                   ,0
+PATIENT_17c565f300365a5a,VISIT_9d3df2e0d726532e,DIABETES EDUCATION                                     ,0

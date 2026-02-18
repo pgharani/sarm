@@ -1,0 +1,417 @@
+icd,pattern,version,description,in_cdc_def_paper
+E950.0,E950.0,9,"Suicide and self-inflicted poisoning by analgesics, antipyretics, and antirheumatics",True
+E950.1,E950.1,9,Suicide and self-inflicted poisoning by barbiturates ,True
+E950.2,E950.2,9,Suicide and self-inflicted poisoning by other sedatives and hypnotics ,True
+E950.3,E950.3,9,Suicide and self-inflicted poisoning by tranquilizers and other psychotropic agents ,True
+E950.4,E950.4,9,Suicide and self-inflicted poisoning by other specified drugs and medicinal substances ,True
+E950.5,E950.5,9,Suicide and self-inflicted poisoning by unspecified drug or medicinal substance ,True
+E950.6,E950.6,9,Suicide and self-inflicted poisoning by agricultural and horticultural chemical and pharmaceutical preparations other than  plant foods and fertilizers ,True
+E950.7,E950.7,9,Suicide and self-inflicted poisoning by corrosive and caustic substances ,True
+E950.8,E950.8,9,Suicide and self-inflicted poisoning by arsenic and its compounds ,True
+E950.9,E950.9,9,Suicide and self-inflicted poisoning by other and unspecified solid and liquid substances ,True
+E951.0,E951.0,9,Suicide and self-inflicted poisoning by gas distributed by pipeline ,True
+E951.1,E951.1,9,Suicide and self-inflicted poisoning by liquefied petroleum gas distributed in mobile containers ,True
+E951.8,E951.8,9,Suicide and self-inflicted poisoning by other utility gas ,True
+E952.0,E952.0,9,Suicide and self-inflicted poisoning by motor vehicle exhaust gas ,True
+E952.1,E952.1,9,Suicide and self-inflicted poisoning by other carbon monoxide ,True
+E952.8,E952.8,9,Suicide and self-inflicted poisoning by other specified gases and vapors ,True
+E952.9,E952.9,9,Suicide and self-inflicted poisoning by unspecified gases and vapors ,True
+E953.0,E953.0,9,Suicide and self-inflicted poisoning by hanging ,True
+E953.1,E953.1,9,Suicide and self-inflicted injury by suffocation by plastic bag ,True
+E953.8,E953.8,9,"Suicide and self-inflicted injury by other specified hanging, strangulation, and suffocation",True
+E953.9,E953.9,9,"Suicide and self-inflicted injury by other unspecified hanging, strangulation, and suffocation",True
+E954,E954,9,Suicide and self-inflicted injury by submersion [drowning] ,True
+E955.0,E955.0,9,Suicide and self-inflicted injury by handgun ,True
+E955.1,E955.1,9,Suicide and self-inflicted injury by shotgun ,True
+E955.2,E955.2,9,Suicide and self-inflicted injury by hunting rifle ,True
+E955.3,E955.3,9,Suicide and self-inflicted injury by military firearms ,True
+E955.4,E955.4,9,Suicide and self-inflicted injury by other and unspecified firearm ,True
+E955.5,E955.5,9,Suicide and self-inflicted injury by explosives ,True
+E955.6,E955.6,9,Suicide and self-inflicted injury by airgun ,True
+E955.7,E955.7,9,Suicide and self-inflicted injury by paintball gun ,True
+E955.9,E955.9,9,"Suicide and self-inflicted injury by unspecified firearms, airguns, and explosives",True
+E956,E956,9,Suicide and self-inflicted injury by cutting and piercing instrument ,True
+E957.0,E957.0,9,"Suicide and self-inflicted injury by jumping from high place, residential premises",True
+E957.1,E957.1,9,"Suicide and self-inflicted injury by jumping from high place, other man-made structures",True
+E958.0,E958.0,9,Suicide and self-inflicted injury by jumping or lying before moving object ,True
+E958.1,E958.1,9,"Suicide and self-inflicted injury by burns, fire",True
+E958.2,E958.2,9,Suicide and self-inflicted injury by scald ,True
+E958.3,E958.3,9,Suicide and self-inflicted injury by extremes of cold ,True
+E958.4,E958.4,9,Suicide and self-inflicted injury by electrocution ,True
+E958.5,E958.5,9,Suicide and self-inflicted injury by crashing of motor vehicle ,True
+E958.6,E958.6,9,Suicide and self-inflicted injury by crashing of aircraft ,True
+E958.7,E958.7,9,"Suicide and self-inflicted injury by caustic substances, except poisoning",True
+E958.8,E958.8,9,Suicide and self-inflicted injury by other specified means ,True
+E958.9,E958.9,9,Suicide and self-inflicted injury by unspecified means ,True
+E959,E959,9,Late effects of self-inflicted injury ,True
+X71.0xx,X71.0__%,10,Intentional self-harm by drowning and submersion while in bathtub ,True
+X71.1xx,X71.1__%,10,Intentional self-harm by drowning and submersion while in swimming pool ,True
+X71.2xx,X71.2__%,10,Intentional self-harm by drowning and submersion after jumping into swimming pool ,True
+X71.3xx,X71.3__%,10,Intentional self-harm by drowning and submersion in natural water ,True
+X71.8xx,X71.8__%,10,Other intentional self-harm by drowning and submersion ,True
+X71.9xx,X71.9__%,10,"Intentional self-harm by drowning and submersion, unspecified",True
+X72.xxx,X72.___%,10,Intentional self-harm by handgun discharge ,True
+X73.0xx,X73.0__%,10,Intentional self-harm by shotgun discharge ,True
+X73.1xx,X73.1__%,10,Intentional self-harm by hunting rifle discharge ,True
+X73.2xx,X73.2__%,10,Intentional self-harm by machine gun discharge ,True
+X73.8xx,X73.8__%,10,Intentional self-harm by other larger firearm discharge ,True
+X73.9xx,X73.9__%,10,Intentional self-harm by unspecified larger firearm discharge ,True
+X74.01x,X74.01_%,10,Intentional self-harm by airgun ,True
+X74.02x,X74.02_%,10,Intentional self-harm by paintball gun ,True
+X74.09x,X74.09_%,10,"Intentional self-harm by other gas, air, or spring-operated gun",True
+X74.8xx,X74.8__%,10,Intentional self-harm by other firearm discharge ,True
+X74.9xx,X74.9__%,10,Intentional self-harm by unspecified firearm discharge ,True
+X75.xxx,X75.___%,10,Intentional self-harm by explosive material ,True
+X76.xxx,X76.___%,10,"Intentional self-harm by smoke, fire, and flames",True
+X77.0xx,X77.0__%,10,Intentional self-harm by steam or hot vapors ,True
+X77.1xx,X77.1__%,10,Intentional self-harm by hot tap water ,True
+X77.2xx,X77.2__%,10,Intentional self-harm by other hot fluids ,True
+X77.3xx,X77.3__%,10,Intentional self-harm by hot household appliances ,True
+X77.8xx,X77.8__%,10,Intentional self-harm by other hot objects ,True
+X77.9xx,X77.9__%,10,Intentional self-harm by unspecified hot objects ,True
+X78.0xx,X78.0__%,10,Intentional self-harm by sharp glass ,True
+X78.1xx,X78.1__%,10,Intentional self-harm by knife ,True
+X78.2xx,X78.2__%,10,Intentional self-harm by sword or dagger ,True
+X78.8xx,X78.8__%,10,Intentional self-harm by other sharp object ,True
+X78.9xx,X78.9__%,10,Intentional self-harm by unspecified sharp object ,True
+X79.xxx,X79.___%,10,Intentional self-harm by blunt object ,True
+X80.xxx,X80.___%,10,Intentional self-harm by jumping from a high place ,True
+X81.0xx,X81.0__%,10,Intentional self-harm by jumping or lying in front of motor vehicle ,True
+X81.1xx,X81.1__%,10,Intentional self-harm by jumping or lying in front of (subway) train ,True
+X81.8xx,X81.8__%,10,Intentional self-harm by jumping or lying in front of other moving object ,True
+X82.0xx,X82.0__%,10,Intentional collision of motor vehicle with other motor vehicle ,True
+X82.1xx,X82.1__%,10,Intentional collision of motor vehicle with train ,True
+X82.2xx,X82.2__%,10,Intentional collision of motor vehicle with tree ,True
+X82.8xx,X82.8__%,10,Other intentional self-harm by crashing of motor vehicle ,True
+X83.0xx,X83.0__%,10,Intentional self-harm by crashing of aircraft ,True
+X83.1xx,X83.1__%,10,Intentional self-harm by electrocution ,True
+X83.2xx,X83.2__%,10,Intentional self-harm by exposure to extremes of cold ,True
+X83.8xx,X83.8__%,10,Intentional self-harm by other specified means ,True
+T36.0x2,T36.0_2%,10,"Poisoning by penicillins, intentional self-harm",True
+T36.1x2,T36.1_2%,10,"Poisoning by cephalosporins and other beta-lactam antibiotics, intentional self-harm",True
+T36.2x2,T36.2_2%,10,"Poisoning by chloramphenicol group, intentional self-harm",True
+T36.3x2,T36.3_2%,10,"Poisoning by macrolides, intentional self-harm",True
+T36.4x2,T36.4_2%,10,"Poisoning by tetracyclines, intentional self-harm",True
+T36.5x2,T36.5_2%,10,"Poisoning by aminoglycosides, intentional self-harm",True
+T36.6x2,T36.6_2%,10,"Poisoning by rifampicins, intentional self-harm",True
+T36.7x2,T36.7_2%,10,"Poisoning by antifungal antibiotics, systemically used, intentional self-harm",True
+T36.8x2,T36.8_2%,10,"Poisoning by other systemic antibiotics, intentional self-harm",True
+T36.92x,T36.92_%,10,"Poisoning by unspecified systemic antibiotic, intentional self-harm",True
+T37.0x2,T37.0_2%,10,"Poisoning by sulfonamides, intentional self-harm",True
+T37.1x2,T37.1_2%,10,"Poisoning by antimycobacterial drugs, intentional self-harm",True
+T37.2x2,T37.2_2%,10,"Poisoning by antimalarials and drugs acting on other blood protozoa, intentional self-harm",True
+T37.3x2,T37.3_2%,10,"Poisoning by other antiprotozoal drugs, intentional self-harm",True
+T37.4x2,T37.4_2%,10,"Poisoning by anthelminthics, intentional self-harm",True
+T37.5x2,T37.5_2%,10,"Poisoning by antiviral drugs, intentional self-harm",True
+T37.8x2,T37.8_2%,10,"Poisoning by other specified systemic anti-infectives and antiparasitics, intentional self-harm",True
+T37.92x,T37.92_%,10,"Poisoning by unspecified systemic anti-infective and antiparasitics, intentional self-harm",True
+T38.0x2,T38.0_2%,10,"Poisoning by glucocorticoids and synthetic analogues, intentional self-harm",True
+T38.1x2,T38.1_2%,10,"Poisoning by thyroid hormones and substitutes, intentional self-harm",True
+T38.2x2,T38.2_2%,10,"Poisoning by antithyroid drugs, intentional self-harm",True
+T38.3x2,T38.3_2%,10,"Poisoning by insulin and oral hypoglycemic [antidiabetic] drugs, intentional self-harm",True
+T38.4x2,T38.4_2%,10,"Poisoning by oral contraceptives, intentional self-harm",True
+T38.5x2,T38.5_2%,10,"Poisoning by other estrogens and progestogens, intentional self-harm",True
+T38.6x2,T38.6_2%,10,"Poisoning by antigonadotrophins, antiestrogens, antiandrogens, not elsewhere classified, intentional self-harm",True
+T38.7x2,T38.7_2%,10,"Poisoning by androgens and anabolic congeners, intentional self-harm",True
+T38.802,T38.802%,10,"Poisoning by unspecified hormones and synthetic substitutes, intentional self-harm",True
+T38.812,T38.812%,10,"Poisoning by anterior pituitary [adenohypophyseal] hormones, intentional self-harm",True
+T38.892,T38.892%,10,"Poisoning by other hormones and synthetic substitutes, intentional self-harm",True
+T38.902,T38.902%,10,"Poisoning by unspecified hormone antagonists, intentional self-harm",True
+T38.992,T38.992%,10,"Poisoning by other hormone antagonists, intentional self-harm",True
+T39.012,T39.012%,10,"Poisoning by aspirin, intentional self-harm",True
+T39.092,T39.092%,10,"Poisoning by salicylates, intentional self-harm",True
+T39.1x2,T39.1_2%,10,"Poisoning by 4-Aminophenol derivatives, intentional self-harm",True
+T39.2x2,T39.2_2%,10,"Poisoning by pyrazolone derivatives, intentional self-harm",True
+T39.312,T39.312%,10,"Poisoning by propionic acid derivatives, intentional self-harm",True
+T39.392,T39.392%,10,"Poisoning by other nonsteroidal anti-inflammatory drugs [NSAID], intentional self-harm",True
+T39.4x2,T39.4_2%,10,"Poisoning by antirheumatics, not elsewhere classified, intentional self-harm",True
+T39.8x2,T39.8_2%,10,"Poisoning by other nonopioid analgesics and antipyretics, not elsewhere classified, intentional self-harm",True
+T39.92x,T39.92_%,10,"Poisoning by unspecified nonopioid analgesic, antipyretic and antirheumatic, intentional self-harm",True
+T40.0x2,T40.0_2%,10,"Poisoning by opium, intentional self-harm",True
+T40.1x2,T40.1_2%,10,"Poisoning by heroin, intentional self-harm",True
+T40.2x2,T40.2_2%,10,"Poisoning by other opioids, intentional self-harm",True
+T40.3x2,T40.3_2%,10,"Poisoning by methadone, intentional self-harm",True
+T40.4x2,T40.4_2%,10,"Poisoning by other synthetic narcotics, intentional self-harm",True
+T40.5x2,T40.5_2%,10,"Poisoning by cocaine, intentional self-harm",True
+T40.602,T40.602%,10,"Poisoning by unspecified narcotics, intentional self-harm",True
+T40.692,T40.692%,10,"Poisoning by other narcotics, intentional self-harm",True
+T40.7x2,T40.7_2%,10,"Poisoning by cannabis (derivatives), intentional self-harm",True
+T40.8x2,T40.8_2%,10,"Poisoning by lysergide [LSD], intentional self-harm",True
+T40.902,T40.902%,10,"Poisoning by unspecified psychodysleptics [hallucinogens], intentional self-harm",True
+T40.992,T40.992%,10,"Poisoning by other psychodysleptics [hallucinogens], intentional self-harm",True
+T41.0x2,T41.0_2%,10,"Poisoning by inhaled anesthetics, intentional self-harm",True
+T41.1x2,T41.1_2%,10,"Poisoning by intravenous anesthetics, intentional self-harm",True
+T41.202,T41.202%,10,"Poisoning by unspecified general anesthetics, intentional self-harm",True
+T41.292,T41.292%,10,"Poisoning by other general anesthetics, intentional self-harm",True
+T41.3x2,T41.3_2%,10,"Poisoning by local anesthetics, intentional self-harm",True
+T41.42x,T41.42_%,10,"Poisoning by unspecified anesthetic, intentional self-harm",True
+T41.5x2,T41.5_2%,10,"Poisoning by therapeutic gases, intentional self-harm",True
+T42.0x2,T42.0_2%,10,"Poisoning by hydantoin derivatives, intentional self-harm",True
+T42.1x2,T42.1_2%,10,"Poisoning by iminostilbenes, intentional self-harm",True
+T42.2x2,T42.2_2%,10,"Poisoning by succinimides and oxazolidinediones, intentional self-harm",True
+T42.3x2,T42.3_2%,10,"Poisoning by barbiturates, intentional self-harm",True
+T42.4x2,T42.4_2%,10,"Poisoning by benzodiazepines, intentional self-harm",True
+T42.5x2,T42.5_2%,10,"Poisoning by mixed antiepileptics, intentional self-harm",True
+T42.6x2,T42.6_2%,10,"Poisoning by other antiepileptic and sedative-hypnotic drugs, intentional self-harm",True
+T42.72x,T42.72_%,10,"Poisoning by unspecified antiepileptic and sedative-hypnotic drugs, intentional self-harm",True
+T42.8x2,T42.8_2%,10,"Poisoning by antiparkinsonism drugs and other central muscle-tone depressants, intentional self-harm",True
+T43.012,T43.012%,10,"Poisoning by tricyclic antidepressants, intentional self-harm",True
+T43.022,T43.022%,10,"Poisoning by tetracyclic antidepressants, intentional self-harm",True
+T43.1x2,T43.1_2%,10,"Poisoning by monoamine-oxidase-inhibitor antidepressants, intentional self-harm",True
+T43.202,T43.202%,10,"Poisoning by unspecified antidepressants, intentional self-harm",True
+T43.212,T43.212%,10,"Poisoning by selective serotonin and norepinephrine reuptake inhibitors, intentional self-harm",True
+T43.222,T43.222%,10,"Poisoning by selective serotonin reuptake inhibitors, intentional self-harm",True
+T43.292,T43.292%,10,"Poisoning by other antidepressants, intentional self-harm",True
+T43.3x2,T43.3_2%,10,"Poisoning by phenothiazine antipsychotics and neuroleptics, intentional self-harm",True
+T43.4x2,T43.4_2%,10,"Poisoning by butyrophenone and thiothixene neuroleptics, intentional self-harm",True
+T43.502,T43.502%,10,"Poisoning by unspecified antipsychotics and neuroleptics, intentional self-harm",True
+T43.592,T43.592%,10,"Poisoning by other antipsychotics and neuroleptics, intentional self-harm",True
+T43.602,T43.602%,10,"Poisoning by unspecified psychostimulants, intentional self-harm",True
+T43.612,T43.612%,10,"Poisoning by caffeine, intentional self-harm",True
+T43.622,T43.622%,10,"Poisoning by amphetamines, intentional self-harm",True
+T43.632,T43.632%,10,"Poisoning by methylphenidate, intentional self-harm",True
+T43.692,T43.692%,10,"Poisoning by other psychostimulants, intentional self-harm",True
+T43.8x2,T43.8_2%,10,"Poisoning by other psychotropic drugs, intentional self-harm",True
+T43.92x,T43.92_%,10,"Poisoning by unspecified psychotropic drug, intentional self-harm",True
+T44.0x2,T44.0_2%,10,"Poisoning by anticholinesterase agents, intentional self-harm",True
+T44.1x2,T44.1_2%,10,"Poisoning by other parasympathomimetics [cholinergics], intentional self-harm",True
+T44.2x2,T44.2_2%,10,"Poisoning by ganglionic blocking drugs, intentional self-harm",True
+T44.3x2,T44.3_2%,10,"Poisoning by other parasympatholytics [anticholinergics and antimuscarinics] and spasmolytics, intentional self-harm",True
+T44.4x2,T44.4_2%,10,"Poisoning by predominantly alpha-adrenoreceptor agonists, intentional self-harm",True
+T44.5x2,T44.5_2%,10,"Poisoning by predominantly beta-adrenoreceptor agonists, intentional self-harm",True
+T44.6x2,T44.6_2%,10,"Poisoning by alpha-adrenoreceptor antagonists, intentional self-harm",True
+T44.7x2,T44.7_2%,10,"Poisoning by beta-adrenoreceptor antagonists, intentional self-harm",True
+T44.8x2,T44.8_2%,10,"Poisoning by centrally-acting and adrenergic-neuron-blocking agents, intentional self-harm",True
+T50.1x2,T50.1_2%,10,"Poisoning by loop [high-ceiling] diuretics, intentional self-harm",True
+T44.902,T44.902%,10,"Poisoning by unspecified drugs primarily affecting the autonomic nervous system, intentional self-harm",True
+T44.992,T44.992%,10,"Poisoning by other drug primarily affecting the autonomic nervous system, intentional self-harm",True
+T45.0x2,T45.0_2%,10,"Poisoning by antiallergic and antiemetic drugs, intentional self-harm",True
+T45.1x2,T45.1_2%,10,"Poisoning by antineoplastic and immunosuppressive drugs, intentional self-harm",True
+T45.2x2,T45.2_2%,10,"Poisoning by vitamins, intentional self-harm",True
+T45.3x2,T45.3_2%,10,"Poisoning by enzymes, intentional self-harm",True
+T45.4x2,T45.4_2%,10,"Poisoning by iron and its compounds, intentional self-harm",True
+T45.512,T45.512%,10,"Poisoning by anticoagulants, intentional self-harm",True
+T45.522,T45.522%,10,"Poisoning by antithrombotic drugs, intentional self-harm",True
+T45.602,T45.602%,10,"Poisoning by unspecified fibrinolysis-affecting drugs, intentional self-harm",True
+T45.612,T45.612%,10,"Poisoning by thrombolytic drug, intentional self-harm",True
+T45.622,T45.622%,10,"Poisoning by hemostatic drug, intentional self-harm",True
+T45.692,T45.692%,10,"Poisoning by other fibrinolysis-affecting drugs, intentional self-harm",True
+T45.7x2,T45.7_2%,10,"Poisoning by anticoagulant antagonists, vitamin K and other coagulants, intentional self-harm",True
+T45.8x2,T45.8_2%,10,"Poisoning by other primarily systemic and hematological agents, intentional self-harm",True
+T45.92x,T45.92_%,10,"Poisoning by unspecified primarily systemic and hematological agent, intentional self-harm",True
+T46.0x2,T46.0_2%,10,"Poisoning by cardiac-stimulant glycosides and drugs of similar action, intentional self-harm",True
+T46.1x2,T46.1_2%,10,"Poisoning by calcium-channel blockers, intentional self-harm",True
+T46.2x2,T46.2_2%,10,"Poisoning by other antidysrhythmic drugs, intentional self-harm",True
+T46.3x2,T46.3_2%,10,"Poisoning by coronary vasodilators, intentional self-harm",True
+T46.4x2,T46.4_2%,10,"Poisoning by angiotensin-converting-enzyme inhibitors, intentional self-harm",True
+T46.5x2,T46.5_2%,10,"Poisoning by other antihypertensive drugs, intentional self-harm",True
+T46.6x2,T46.6_2%,10,"Poisoning by antihyperlipidemic and antiarteriosclerotic drugs, intentional self-harm",True
+T46.7x2,T46.7_2%,10,"Poisoning by peripheral vasodilators, intentional self-harm",True
+T46.8x2,T46.8_2%,10,"Poisoning by antivaricose drugs, including sclerosing agents, intentional self-harm",True
+T46.902,T46.902%,10,"Poisoning by unspecified agents primarily affecting the cardiovascular system, intentional self-harm",True
+T46.992,T46.992%,10,"Poisoning by other agents primarily affecting the cardiovascular system, intentional self-harm",True
+T47.0x2,T47.0_2%,10,"Poisoning by histamine H2-receptor blockers, intentional self-harm",True
+T47.1x2,T47.1_2%,10,"Poisoning by other antacids and anti-gastric-secretion drugs, intentional self-harm",True
+T47.2x2,T47.2_2%,10,"Poisoning by stimulant laxatives, intentional self-harm",True
+T47.3x2,T47.3_2%,10,"Poisoning by saline and osmotic laxatives, intentional self-harm",True
+T47.4x2,T47.4_2%,10,"Poisoning by other laxatives, intentional self-harm",True
+T47.5x2,T47.5_2%,10,"Poisoning by digestants, intentional self-harm",True
+T47.6x2,T47.6_2%,10,"Poisoning by antidiarrheal drugs, intentional self-harm",True
+T47.7x2,T47.7_2%,10,"Poisoning by emetics, intentional self-harm",True
+T47.8x2,T47.8_2%,10,"Poisoning by other agents primarily affecting gastrointestinal system, intentional self-harm",True
+T47.92x,T47.92_%,10,"Poisoning by unspecified agents primarily affecting the gastrointestinal system, intentional self-harm",True
+T48.0x2,T48.0_2%,10,"Poisoning by oxytocic drugs, intentional self-harm",True
+T48.1x2,T48.1_2%,10,"Poisoning by skeletal muscle relaxants [neuromuscular blocking agents], intentional self-harm",True
+T48.202,T48.202%,10,"Poisoning by unspecified drugs acting on muscles, intentional self-harm",True
+T48.292,T48.292%,10,"Poisoning by other drugs acting on muscles, intentional self-harm",True
+T48.3x2,T48.3_2%,10,"Poisoning by antitussives, intentional self-harm",True
+T48.4x2,T48.4_2%,10,"Poisoning by expectorants, intentional self-harm",True
+T48.5x2,T48.5_2%,10,"Poisoning by other anti-common-cold drugs, intentional self-harm",True
+T48.6x2,T48.6_2%,10,"Poisoning by antiasthmatics, intentional self-harm",True
+T48.902,T48.902%,10,"Poisoning by unspecified agents primarily acting on the respiratory system, intentional self-harm",True
+T48.992,T48.992%,10,"Poisoning by other agents primarily acting on the respiratory system, intentional self-harm",True
+T49.0x2,T49.0_2%,10,"Poisoning by local antifungal, anti-infective and anti-inflammatory drugs, intentional self-harm",True
+T49.1x2,T49.1_2%,10,"Poisoning by antipruritics, intentional self-harm",True
+T49.2x2,T49.2_2%,10,"Poisoning by local astringents and local detergents, intentional self-harm",True
+T49.3x2,T49.3_2%,10,"Poisoning by emollients, demulcents and protectants, intentional self-harm",True
+T49.4x2,T49.4_2%,10,"Poisoning by keratolytics, keratoplastics, and other hair treatment drugs and preparations, intentional self-harm",True
+T49.5x2,T49.5_2%,10,"Poisoning by ophthalmological drugs and preparations, intentional self-harm",True
+T49.6x2,T49.6_2%,10,"Poisoning by otorhinolaryngological drugs and preparations, intentional self-harm",True
+T49.7x2,T49.7_2%,10,"Poisoning by dental drugs, topically applied, intentional self-harm",True
+T49.8x2,T49.8_2%,10,"Poisoning by other topical agents, intentional self-harm",True
+T49.92x,T49.92_%,10,"Poisoning by unspecified topical agent, intentional self-harm",True
+T50.0x2,T50.0_2%,10,"Poisoning by mineralocorticoids and their antagonists, intentional self-harm",True
+T50.2x2,T50.2_2%,10,"Poisoning by carbonic-anhydrase inhibitors, benzothiadiazides and other diuretics, intentional self-harm",True
+T50.3x2,T50.3_2%,10,"Poisoning by electrolytic, caloric and water-balance agents, intentional self-harm",True
+T50.4x2,T50.4_2%,10,"Poisoning by drugs affecting uric acid metabolism, intentional self-harm",True
+T50.5x2,T50.5_2%,10,"Poisoning by appetite depressants, intentional self-harm",True
+T50.6x2,T50.6_2%,10,"Poisoning by antidotes and chelating agents, intentional self-harm",True
+T50.7x2,T50.7_2%,10,"Poisoning by analeptics and opioid receptor antagonists, intentional self-harm",True
+T50.8x2,T50.8_2%,10,"Poisoning by diagnostic agents, intentional self-harm",True
+T50.902,T50.902%,10,"Poisoning by unspecified drugs, medicaments and biological substances, intentional self-harm",True
+T50.992,T50.992%,10,"Poisoning by other drugs, medicaments and biological substances, intentional self-harm",True
+T50.A12,T50.A12%,10,"Poisoning by pertussis vaccine, including combinations with a pertussis component, intentional self-harm",True
+T50.A22,T50.A22%,10,"Poisoning by mixed bacterial vaccines without a pertussis component, intentional self-harm",True
+T50.A92,T50.A92%,10,"Poisoning by other bacterial vaccines, intentional self-harm",True
+T50.B12,T50.B12%,10,"Poisoning by smallpox vaccines, intentional self-harm",True
+T50.B92,T50.B92%,10,"Poisoning by other viral vaccines, intentional self-harm",True
+T50.Z12,T50.Z12%,10,"Poisoning by immunoglobulin, intentional self-harm",True
+T50.Z92,T50.Z92%,10,"Poisoning by other vaccines and biological substances, intentional self-harm",True
+T51.0x2,T51.0_2%,10,"Toxic effect of ethanol, intentional self-harm",True
+T51.1x2,T51.1_2%,10,"Toxic effect of methanol, intentional self-harm",True
+T51.2x2,T51.2_2%,10,"Toxic effect of 2-Propanol, intentional self-harm",True
+T51.3x2,T51.3_2%,10,"Toxic effect of fusel oil, intentional self-harm",True
+T51.8x2,T51.8_2%,10,"Toxic effect of other alcohols, intentional self-harm",True
+T51.92x,T51.92_%,10,"Toxic effect of unspecified alcohol, intentional self-harm",True
+T52.0x2,T52.0_2%,10,"Toxic effect of petroleum products, intentional self-harm",True
+T52.1x2,T52.1_2%,10,"Toxic effect of benzene, intentional self-harm",True
+T52.2x2,T52.2_2%,10,"Toxic effect of homologues of benzene, intentional self-harm",True
+T52.3x2,T52.3_2%,10,"Toxic effect of glycols, intentional self-harm",True
+T52.4x2,T52.4_2%,10,"Toxic effect of ketones, intentional self-harm",True
+T52.8x2,T52.8_2%,10,"Toxic effect of other organic solvents, intentional self-harm",True
+T52.92x,T52.92_%,10,"Toxic effect of unspecified organic solvent, intentional self-harm",True
+T53.0x2,T53.0_2%,10,"Toxic effect of carbon tetrachloride, intentional self-harm",True
+T53.1x2,T53.1_2%,10,"Toxic effect of chloroform, intentional self-harm",True
+T53.2x2,T53.2_2%,10,"Toxic effect of trichloroethylene, intentional self-harm",True
+T53.3x2,T53.3_2%,10,"Toxic effect of tetrachloroethylene, intentional self-harm",True
+T53.4x2,T53.4_2%,10,"Toxic effect of dichloromethane, intentional self-harm",True
+T53.5x2,T53.5_2%,10,"Toxic effect of chlorofluorocarbons, intentional self-harm",True
+T53.6x2,T53.6_2%,10,"Toxic effect of other halogen derivatives of aliphatic hydrocarbons, intentional self-harm",True
+T53.7x2,T53.7_2%,10,"Toxic effect of other halogen derivatives of aromatic hydrocarbons, intentional self-harm",True
+T53.92x,T53.92_%,10,"Toxic effect of unspecified halogen derivatives of aliphatic and aromatic hydrocarbons, intentional self-harm",True
+T54.0x2,T54.0_2%,10,"Toxic effect of phenol and phenol homologues, intentional self-harm",True
+T54.1x2,T54.1_2%,10,"Toxic effect of other corrosive organic compounds, intentional self-harm",True
+T54.2x2,T54.2_2%,10,"Toxic effect of corrosive acids and acid-like substances, intentional self-harm",True
+T54.3x2,T54.3_2%,10,"Toxic effect of corrosive alkalis and alkali-like substances, intentional self-harm",True
+T54.92x,T54.92_%,10,"Toxic effect of unspecified corrosive substance, intentional self-harm",True
+T55.0x2,T55.0_2%,10,"Toxic effect of soaps, intentional self-harm",True
+T55.1x2,T55.1_2%,10,"Toxic effect of detergents, intentional self-harm",True
+T56.0x2,T56.0_2%,10,"Toxic effect of lead and its compounds, intentional self-harm",True
+T56.1x2,T56.1_2%,10,"Toxic effect of mercury and its compounds, intentional self-harm",True
+T56.2x2,T56.2_2%,10,"Toxic effect of chromium and its compounds, intentional self-harm",True
+T56.3x2,T56.3_2%,10,"Toxic effect of cadmium and its compounds, intentional self-harm",True
+T56.4x2,T56.4_2%,10,"Toxic effect of copper and its compounds, intentional self-harm",True
+T56.5x2,T56.5_2%,10,"Toxic effect of zinc and its compounds, intentional self-harm",True
+T56.6x2,T56.6_2%,10,"Toxic effect of tin and its compounds, intentional self-harm",True
+T56.7x2,T56.7_2%,10,"Toxic effect of beryllium and its compounds, intentional self-harm",True
+T56.812,T56.812%,10,"Toxic effect of thallium, intentional self-harm",True
+T56.892,T56.892%,10,"Toxic effect of other metals, intentional self-harm",True
+T56.92x,T56.92_%,10,"Toxic effect of unspecified metal, intentional self-harm",True
+T57.0x2,T57.0_2%,10,"Toxic effect of arsenic and its compounds, intentional self-harm",True
+T57.1x2,T57.1_2%,10,"Toxic effect of phosphorus and its compounds, intentional self-harm",True
+T57.2x2,T57.2_2%,10,"Toxic effect of manganese and its compounds, intentional self-harm",True
+T57.3x2,T57.3_2%,10,"Toxic effect of hydrogen cyanide, intentional self-harm",True
+T57.8x2,T57.8_2%,10,"Toxic effect of other specified inorganic substances, intentional self-harm",True
+T57.92x,T57.92_%,10,"Toxic effect of unspecified inorganic substance, intentional self-harm",True
+T58.02x,T58.02_%,10,"Toxic effect of carbon monoxide from motor vehicle exhaust, intentional self-harm",True
+T58.12x,T58.12_%,10,"Toxic effect of carbon monoxide from utility gas, intentional self-harm",True
+T58.2x2,T58.2_2%,10,"Toxic effect of carbon monoxide from incomplete combustion of other domestic fuels, intentional self-harm",True
+T58.8x2,T58.8_2%,10,"Toxic effect of carbon monoxide from other source, intentional self-harm",True
+T58.92x,T58.92_%,10,"Toxic effect of carbon monoxide from unspecified source, intentional self-harm",True
+T59.0x2,T59.0_2%,10,"Toxic effect of nitrogen oxides, intentional self-harm",True
+T59.1x2,T59.1_2%,10,"Toxic effect of sulfur dioxide, intentional self-harm",True
+T59.2x2,T59.2_2%,10,"Toxic effect of formaldehyde, intentional self-harm",True
+T59.3x2,T59.3_2%,10,"Toxic effect of lacrimogenic gas, intentional self-harm",True
+T59.4x2,T59.4_2%,10,"Toxic effect of chlorine gas, intentional self-harm",True
+T59.5x2,T59.5_2%,10,"Toxic effect of fluorine gas and hydrogen fluoride, intentional self-harm",True
+T59.6x2,T59.6_2%,10,"Toxic effect of hydrogen sulfide, intentional self-harm",True
+T59.7x2,T59.7_2%,10,"Toxic effect of carbon dioxide, intentional self-harm",True
+T59.812,T59.812%,10,"Toxic effect of smoke, intentional self-harm",True
+T59.892,T59.892%,10,"Toxic effect of other specified gases, fumes and vapors, intentional self-harm",True
+T59.92x,T59.92_%,10,"Toxic effect of unspecified gases, fumes and vapors, intentional self-harm",True
+T60.0x2,T60.0_2%,10,"Toxic effect of organophosphate and carbamate insecticides, intentional self-harm",True
+T60.1x2,T60.1_2%,10,"Toxic effect of halogenated insecticides, intentional self-harm",True
+T60.2x2,T60.2_2%,10,"Toxic effect of other insecticides, intentional self-harm",True
+T60.3x2,T60.3_2%,10,"Toxic effect of herbicides and fungicides, intentional self-harm",True
+T60.4x2,T60.4_2%,10,"Toxic effect of rodenticides, intentional self-harm",True
+T60.8x2,T60.8_2%,10,"Toxic effect of other pesticides, intentional self-harm",True
+T60.92x,T60.92_%,10,"Toxic effect of unspecified pesticide, intentional self-harm",True
+T61.02x,T61.02_%,10,"Ciguatera fish poisoning, intentional self-harm",True
+T61.12x,T61.12_%,10,"Scombroid fish poisoning, intentional self-harm",True
+T61.772,T61.772%,10,"Other fish poisoning, intentional self-harm",True
+T61.782,T61.782%,10,"Other shellfish poisoning, intentional self-harm",True
+T61.8x2,T61.8_2%,10,"Toxic effect of other seafood, intentional self-harm",True
+T61.92x,T61.92_%,10,"Toxic effect of unspecified seafood, intentional self-harm",True
+T62.0x2,T62.0_2%,10,"Toxic effect of ingested mushrooms, intentional self-harm",True
+T62.1x2,T62.1_2%,10,"Toxic effect of ingested berries, intentional self-harm",True
+T62.2x2,T62.2_2%,10,"Toxic effect of other ingested (parts of) plant(s), intentional self-harm",True
+T62.8x2,T62.8_2%,10,"Toxic effect of other specified noxious substances eaten as food, intentional self-harm",True
+T62.92x,T62.92_%,10,"Toxic effect of unspecified noxious substance eaten as food, intentional self-harm",True
+T63.002,T63.002%,10,"Toxic effect of unspecified snake venom, intentional self-harm",True
+T63.012,T63.012%,10,"Toxic effect of rattlesnake venom, intentional self-harm",True
+T63.022,T63.022%,10,"Toxic effect of coral snake venom, intentional self-harm",True
+T63.032,T63.032%,10,"Toxic effect of taipan venom, intentional self-harm",True
+T63.042,T63.042%,10,"Toxic effect of cobra venom, intentional self-harm",True
+T63.062,T63.062%,10,"Toxic effect of venom of other North and South American snake, intentional self-harm",True
+T63.072,T63.072%,10,"Toxic effect of venom of other Australian snake, intentional self-harm",True
+T63.082,T63.082%,10,"Toxic effect of venom of other African and Asian snake, intentional self-harm",True
+T63.092,T63.092%,10,"Toxic effect of venom of other snake, intentional self-harm",True
+T63.112,T63.112%,10,"Toxic effect of venom of gila monster, intentional self-harm",True
+T63.122,T63.122%,10,"Toxic effect of venom of other venomous lizard, intentional self-harm",True
+T63.192,T63.192%,10,"Toxic effect of venom of other reptiles, intentional self-harm",True
+T63.2x2,T63.2_2%,10,"Toxic effect of venom of scorpion, intentional self-harm",True
+T63.302,T63.302%,10,"Toxic effect of unspecified spider venom, intentional self-harm",True
+T63.312,T63.312%,10,"Toxic effect of venom of black widow spider, intentional self-harm",True
+T63.322,T63.322%,10,"Toxic effect of venom of tarantula, intentional self-harm",True
+T63.332,T63.332%,10,"Toxic effect of venom of brown recluse spider, intentional self-harm",True
+T63.392,T63.392%,10,"Toxic effect of venom of other spider, intentional self-harm",True
+T63.412,T63.412%,10,"Toxic effect of venom of centipedes and venomous millipedes, intentional self-harm",True
+T63.422,T63.422%,10,"Toxic effect of venom of ants, intentional self-harm",True
+T63.432,T63.432%,10,"Toxic effect of venom of caterpillars, intentional self-harm",True
+T63.442,T63.442%,10,"Toxic effect of venom of bees, intentional self-harm",True
+T63.452,T63.452%,10,"Toxic effect of venom of hornets, intentional self-harm",True
+T63.462,T63.462%,10,"Toxic effect of venom of wasps, intentional self-harm",True
+T63.482,T63.482%,10,"Toxic effect of venom of other arthropod, intentional self-harm",True
+T63.512,T63.512%,10,"Toxic effect of contact with stingray, intentional self-harm",True
+T63.592,T63.592%,10,"Toxic effect of contact with other venomous fish, intentional self-harm",True
+T63.612,T63.612%,10,"Toxic effect of contact with Portuguese Man-o-war, intentional self-harm",True
+T63.622,T63.622%,10,"Toxic effect of contact with other jellyfish, intentional self-harm",True
+T63.632,T63.632%,10,"Toxic effect of contact with sea anemone, intentional self-harm",True
+T63.692,T63.692%,10,"Toxic effect of contact with other venomous marine animals, intentional self-harm",True
+T63.712,T63.712%,10,"Toxic effect of contact with venomous marine plant, intentional self-harm",True
+T63.792,T63.792%,10,"Toxic effect of contact with other venomous plant, intentional self-harm",True
+T63.812,T63.812%,10,"Toxic effect of contact with venomous frog, intentional self-harm",True
+T63.822,T63.822%,10,"Toxic effect of contact with venomous toad, intentional self-harm",True
+T63.832,T63.832%,10,"Toxic effect of contact with other venomous amphibian, intentional self-harm",True
+T63.892,T63.892%,10,"Toxic effect of contact with other venomous animals, intentional self-harm",True
+T63.92x,T63.92_%,10,"Toxic effect of contact with unspecified venomous animal, intentional self-harm",True
+T64.02x,T64.02_%,10,"Toxic effect of aflatoxin, intentional self-harm",True
+T64.82x,T64.82_%,10,"Toxic effect of other mycotoxin food contaminants, intentional self-harm",True
+T65.0x2,T65.0_2%,10,"Toxic effect of cyanides, intentional self-harm",True
+T65.1x2,T65.1_2%,10,"Toxic effect of strychnine and its salts, intentional self-harm",True
+T65.212,T65.212%,10,"Toxic effect of chewing tobacco, intentional self-harm",True
+T65.222,T65.222%,10,"Toxic effect of tobacco cigarettes, intentional self-harm",True
+T65.292,T65.292%,10,"Toxic effect of other tobacco and nicotine, intentional self-harm",True
+T65.3x2,T65.3_2%,10,"Toxic effect of nitroderivatives and aminoderivatives of benzene and its homologues, intentional self-harm",True
+T65.4x2,T65.4_2%,10,"Toxic effect of carbon disulfide, intentional self-harm",True
+T65.5x2,T65.5_2%,10,"Toxic effect of nitroglycerin and other nitric acids and esters, intentional self-harm",True
+T65.6x2,T65.6_2%,10,"Toxic effect of paints and dyes, not elsewhere classified, intentional self-harm",True
+T65.812,T65.812%,10,"Toxic effect of latex, intentional self-harm",True
+T65.822,T65.822%,10,"Toxic effect of harmful algae and algae toxins, intentional self-harm",True
+T65.832,T65.832%,10,"Toxic effect of fiberglass, intentional self-harm",True
+T65.892,T65.892%,10,"Toxic effect of other specified substances, intentional self-harm",True
+T65.92x,T65.92_%,10,"Toxic effect of unspecified substance, intentional self-harm",True
+T71.112,T71.112%,10,"Asphyxiation due to smothering under pillow, intentional self-harm",True
+T71.122,T71.122%,10,"Asphyxiation due to plastic bag, intentional self-harm",True
+T71.132,T71.132%,10,"Asphyxiation due to being trapped in bed linens, intentional self-harm",True
+T71.152,T71.152%,10,"Asphyxiation due to smothering in furniture, intentional self-harm",True
+T71.162,T71.162%,10,"Asphyxiation due to hanging, intentional self-harm",True
+T71.192,T71.192%,10,"Asphyxiation due to mechanical threat to breathing due to other causes, intentional self-harm",True
+T71.222,T71.222%,10,"Asphyxiation due to being trapped in a car trunk, intentional self-harm",True
+T71.232,T71.232%,10,"Asphyxiation due to being trapped in a (discarded) refrigerator, intentional self-harm",True
+T14.91,T14.91%,10,Suicide attempt ,True
+X67,X67%,10,Intentional self-poisoning by and exposure to other gases and vapours,False
+X65,X65%,10,Intentional self-poisoning by and exposure to alcohol,False
+X70,X70%,10,"Intentional self-harm by hanging, strangulation and suffocation",False
+X64,X64%,10,"Intentional self-poisoning by and exposure to other and unspecified drugs, medicaments and biological substances",False
+X69,X69%,10,Intentional self-poisoning by and exposure to other and unspecified chemicals and noxious substances,False
+X68,X68%,10,Intentional self-poisoning by and exposure to pesticides,False
+X61,X61%,10,"Intentional self-poisoning by and exposure to antiepileptic, sedative-hypnotic, antiparkinsonism and psychotropic drugs, not elsewhere classified",False
+X60,X60%,10,"Intentional self-poisoning by and exposure to nonopioid analgesics, antipyretics and antirheumatics",False
+X66,X66%,10,Intentional self-poisoning by and exposure to organic solvents and halogenated hydrocarbons and their vapours,False
+X62,X62%,10,"Intentional self-poisoning by and exposure to narcotics and psychodysleptics [hallucinogens], not elsewhere classified",False
+X63,X63%,10,Intentional self-poisoning by and exposure to other drugs acting on the autonomic nervous system,False
+X84,X84%,10,Intentional self-harm by unspecified means,False
+Y870,Y870%,10,"Sequelae of intentional self-harm, assault and events of undetermined intent",False
+E957.2,E957.2,9,"Suicide and self-inflicted injury by jumping from high place, natural sites",True
+E957.9,E957.9,9," Suicide and self-inflicted injury by jumping from high place, unspecified",True

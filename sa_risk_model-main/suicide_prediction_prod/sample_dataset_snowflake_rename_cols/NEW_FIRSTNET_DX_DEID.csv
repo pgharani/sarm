@@ -1,0 +1,75 @@
+EMPI_STUDY_ID,VISIT_STUDY_ID,FIRSTNET_DIAGNOSIS,FIRSTNET_SUICIDE_ATTEMPT_FLAG
+PATIENT_e29fdd424aec257f,VISIT_b7dfa5121f08ab42,Acute whiplash injury,0
+PATIENT_55c828fb70f414de,VISIT_59002d8728975391,Intermittent explosive disorder,0
+PATIENT_50ed1ec650e8abb6,VISIT_76e2af61b8705e3e,Influenza A,0
+PATIENT_8b2d2c01a2b704c2,VISIT_03940463c70b6218,Viral illness,0
+PATIENT_6082a96130852eba,VISIT_fc0428a326e7f08f,Syncope,0
+PATIENT_020d598f11127b3e,VISIT_f47db14c1ec47096,Acute pyelonephritis,0
+PATIENT_8b2d2c01a2b704c2,VISIT_1ac3725d6c849f91,Acute myofascial strain of lumbar region,0
+PATIENT_b8fbfd271d09ff29,VISIT_548a684a8ddaab03,Throat discomfort,0
+PATIENT_73c062fd8b83c862,VISIT_77de15a7afb21394,Adolescent depression,0
+PATIENT_73c062fd8b83c862,VISIT_ad7f99a42ac0961e,Depression,0
+PATIENT_89a4b95fd9a44529,VISIT_a486274092d5b506,Need for immunization against rabies,0
+PATIENT_cf0c33b49b7b5d2b,VISIT_254dd76a9cac707b,SVD (spontaneous vaginal delivery),0
+PATIENT_d16a8f47fc403417,VISIT_868e89ff135ddae0,Left thumb sprain,0
+PATIENT_71e642567f5915e6,VISIT_e6bab86bf71864ab,"Adjustment disorders, With depressed mood",0
+PATIENT_4339037a44428892,VISIT_1763b1b8d805c937,Influenza A,0
+PATIENT_91a3c7d132d369a6,VISIT_383bdbef3d719bbd,Vomiting,0
+PATIENT_039e5028f7883ab0,VISIT_d5634f900bf777a2,Contusion of lower leg,0
+PATIENT_9da19fb5584b5d9b,VISIT_c6f24ff832620a18,Asthma attack,0
+PATIENT_d930169156cca445,VISIT_a655a17309cee596,Asthma flare,0
+PATIENT_1fdcbf27e7ee24d7,VISIT_9b8aea0823d9376a,Headache,0
+PATIENT_0a856dce44e648ee,VISIT_e8531e6f8263bf4c,Influenza B,0
+PATIENT_f05f247359bce984,VISIT_436dcae8c072d179,"MDD (major depressive disorder), recurrent severe, without psychosis",0
+PATIENT_e66cb39341d8718c,VISIT_ec34a7916cb42dd2,Bilateral conjunctivitis,0
+PATIENT_1eba43d4dd058164,VISIT_a26502e9189ee73d,Influenza,0
+PATIENT_85da1dbae7cdad8b,VISIT_649adadf4fded7cf,Syncope,0
+PATIENT_71e642567f5915e6,VISIT_cc828ceb7c1839c1,"Major depressive disorder, Recurrent episode, Unspecified",0
+PATIENT_78617cfd3313cf25,VISIT_373ba0d3c707e50a,"Adjustment disorders, Unspecified",0
+PATIENT_03f94034d8a5c84f,VISIT_3e75fb3cf2177014,Allergic reaction,0
+PATIENT_1fdcbf27e7ee24d7,VISIT_9831df517e88a919,Finger pain,0
+PATIENT_8c246ac03a9abc28,VISIT_133165bbb1894cbe,Numbness and tingling,0
+PATIENT_020d598f11127b3e,VISIT_c2fa71995ac0abfc,Spell of altered consciousness,0
+PATIENT_b5741057c9314267,VISIT_72c19af2824282d4,"Major depressive disorder, Recurrent episode, Moderate",0
+PATIENT_d9d2a5d67f6dee68,VISIT_efc6e424b8a69ee1,Chronic left-sided lumbar radiculopathy,0
+PATIENT_ec1d0a34eb7d60f6,VISIT_4193ea96ef873d74,Laceration of finger of right hand,0
+PATIENT_d16a8f47fc403417,VISIT_d61c3c6b655119ac,Left thumb sprain,0
+PATIENT_2dc802f9aac58d31,VISIT_9b46f17251b169e1,Acute pain of right shoulder,0
+PATIENT_d16a8f47fc403417,VISIT_5d7c5ac9b0084bd5,UTI (urinary tract infection),0
+PATIENT_9389c4e4f2db4582,VISIT_19bd1e14f700ba9d,Fracture of finger of left hand,0
+PATIENT_f05f247359bce984,VISIT_dc8345f625778a2a,"Major depressive disorder, Recurrent episode, Severe",0
+PATIENT_ae42107d93e697c3,VISIT_fe7aeb0e1f6a4e4c,Disorder of AC joint of shoulder,0
+PATIENT_d16a8f47fc403417,VISIT_70917c4176db90a7,Mononucleosis,0
+PATIENT_cd06f8db8b9caee0,VISIT_bdd331aac41b8ba8,Lip laceration,0
+PATIENT_4339037a44428892,VISIT_cbdecafe5141cdf6,Fall,0
+PATIENT_8b2d2c01a2b704c2,VISIT_16686029a3982348,Sacral contusion,0
+PATIENT_020d598f11127b3e,VISIT_96aec16733a601ee,"Functional neurological symptom disorder (conversion disorder), With attacks or seizures",0
+PATIENT_315b7554497b4792,VISIT_d160d49784d479f6,Hemoptysis,0
+PATIENT_aa2ce315cd3fce39,VISIT_551ae3f668fbe583,Intermittent explosive disorder,0
+PATIENT_eeebca3bab99d072,VISIT_86384c9649f9549d,Abdominal pain in child,0
+PATIENT_f53e2b20bc02a654,VISIT_2a9af5bf97e106fa,Knee pain,0
+PATIENT_6d6d2d6c81cb367f,VISIT_3cbf59b92864b162,Strain of left groin,0
+PATIENT_79a3ce942715b2ea,VISIT_f7d36433fec3f2bc,Displaced fracture of shaft of left clavicle,0
+PATIENT_6f3d7b9828f9c9e3,VISIT_ffabef2e04b43a15,Oppositional defiant behavior,0
+PATIENT_85da1dbae7cdad8b,VISIT_45f71d16c1c0ac06,Influenza A,0
+PATIENT_8b2d2c01a2b704c2,VISIT_3e42fb48cacd3fb1,Sore throat,0
+PATIENT_c7d84fd9d2ba9e78,VISIT_51e9d1ae5ce65807,Benign paroxysmal positional vertigo,0
+PATIENT_7a8d5fc7d0648432,VISIT_f1a2f2fb5179783c,Frostbite,0
+PATIENT_8e3ded3da7e3e671,VISIT_fe77a06fa3c985bc,Urticaria,0
+PATIENT_96b4da23a7f2e5e8,VISIT_52efc0fb723eabac,CAP (community acquired pneumonia),0
+PATIENT_020d598f11127b3e,VISIT_17e565803466518a,Pyelonephritis,0
+PATIENT_4339037a44428892,VISIT_fb4150b120a4e483,Closed head injury,0
+PATIENT_e66cb39341d8718c,VISIT_bca29cd7d88fa137,"Fracture of fifth toe, right, closed",0
+PATIENT_1adf3cb834eec20b,VISIT_b87e1c500e2c1883,"Unspecified disruptive, impulse-control, and conduct disorder",0
+PATIENT_6f3d7b9828f9c9e3,VISIT_a3f1c3eeac53ec8e,Unspecified anxiety disorder,0
+PATIENT_dcbc6632e9128e08,VISIT_c5f3ddaa19ff9e8a,Abdominal pain in pediatric patient,0
+PATIENT_1ac2c4909366750d,VISIT_040f1dbe05d82769,Food poisoning,0
+PATIENT_85da1dbae7cdad8b,VISIT_2efa6ea49ab7fd6b,Gastroenteritis,0
+PATIENT_d5490ae6c63b8314,VISIT_eddc3e2c08f48ecb,Closed head injury,0
+PATIENT_8c246ac03a9abc28,VISIT_e8934aac5e697e7f,Anxiety,0
+PATIENT_4a06e624d3dfb620,VISIT_6a9855166226f1d1,Abdominal pain,0
+PATIENT_cf0c33b49b7b5d2b,VISIT_225d55783691925c,Hand contusion,0
+PATIENT_4a98a3a805f87ed3,VISIT_168304f56e0c8e89,Closed head injury,0
+PATIENT_039e5028f7883ab0,VISIT_e6a989d4698cf4c0,Closed displaced Salter-Harris type II physeal fracture of distal end of left radius,0
+PATIENT_6f3d7b9828f9c9e3,VISIT_e5303e144f0a60ba,Chest pain,0
+PATIENT_e66cb39341d8718c,VISIT_02193f3f362baa77,Wrist strain,0
